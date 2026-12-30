@@ -24,7 +24,8 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space
 <header><div><h1>Shinkansen satisfaction predictor</h1>
 <p>Train a model on passenger travel and survey data, then predict overall experience for the test set. Your files stay in this browser.</p></div></header>
 <main>
-<h2>Choose the four CSV files</h2>
+<h2>Data</h2>
+<p>Sample data is preloaded: 3,000 training and 750 test passengers, all synthetic. Press <b>Train and predict</b> to try it, or choose all four of your own CSV files.</p>
 <label>Travel data, train <input type="file" id="travelTrain" accept=".csv"></label>
 <label>Survey data, train <input type="file" id="surveyTrain" accept=".csv"></label>
 <label>Travel data, test <input type="file" id="travelTest" accept=".csv"></label>
@@ -37,7 +38,7 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space
 <button id="run">Train and predict</button><button id="stop" disabled>Stop</button><button id="save" disabled>Download submission.csv</button>
 <h2>Progress</h2>
 <progress id="bar" value="0" max="1"></progress>
-<pre id="log" aria-live="polite">Waiting for files.</pre>
+<pre id="log" aria-live="polite">Sample data ready.</pre>
 </main>
 <script src="app.js"></script>
 </body>

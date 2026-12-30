@@ -1,6 +1,8 @@
 # Shinkansen satisfaction predictor
 A static web app version of `shinkansen.py`. Training runs in your browser; no data is uploaded.
 
+The files in `sample/` are synthetic demonstration data, not the competition data. Accuracy on them says nothing about real performance.
+
 ## Publish on GitHub Pages
 1. Unzip, then upload the files to the root of a repository.
 2. In Settings > Pages, choose "Deploy from a branch", `main`, `/ (root)`.

@@ -1,0 +1,751 @@
+ID,Seat_Class,Seat_Comfort,Arrival_Time_Convenient,Catering,Onboard_Wifi_Service,Onboard_Entertainment,Online_Support,Ease_of_Online_Booking,Onboard_Service,Legroom,Baggage_Handling,CheckIn_Service,Cleanliness,Online_Boarding
+100001,Ordinary,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Good,Needs Improvement,Acceptable,Acceptable
+100002,Green Car,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Excellent,Good,Needs Improvement,Acceptable,Extremely Poor,Acceptable,Poor
+100003,Green Car,Excellent,Excellent,Acceptable,Excellent,Good,Excellent,Good,Excellent,Good,Excellent,Excellent,Excellent,Acceptable
+100004,Green Car,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Poor
+100005,Green Car,Good,Good,Good,Good,Acceptable,Acceptable,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Good
+100006,Green Car,Good,Good,Acceptable,Good,Good,Good,Good,Excellent,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100007,Ordinary,Good,Excellent,Excellent,Good,Good,Acceptable,Good,Good,Acceptable,Good,Excellent,Needs Improvement,Acceptable
+100008,Ordinary,Acceptable,Needs Improvement,Extremely Poor,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Excellent,Poor,Acceptable,Needs Improvement
+100009,Ordinary,Acceptable,Good,Excellent,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Good,Needs Improvement,Good,Good
+100010,Green Car,Needs Improvement,Needs Improvement,Acceptable,,,Needs Improvement,,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement
+100011,Ordinary,Needs Improvement,Good,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor,Acceptable,Acceptable
+100012,Green Car,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement
+100013,Green Car,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Excellent,Acceptable,Needs Improvement,Needs Improvement,Good,Excellent
+100014,Ordinary,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Poor,Acceptable,Acceptable,Good,Acceptable,Good
+100015,Ordinary,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Acceptable
+100016,Green Car,Excellent,,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Excellent,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable
+100017,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good,Good,Acceptable,Acceptable,,Acceptable,Good
+100018,Green Car,Excellent,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Good,Needs Improvement,Acceptable,Acceptable,Good,Excellent,Good
+100019,Ordinary,Excellent,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,,Acceptable,Needs Improvement,Good,Excellent,Poor,Good
+100020,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Excellent,Acceptable,Needs Improvement,Needs Improvement,Good,Good,Excellent,Poor,Acceptable,Needs Improvement
+100021,Ordinary,Acceptable,Needs Improvement,,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Poor,Poor,Needs Improvement,Acceptable
+100022,Green Car,Needs Improvement,Poor,Acceptable,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Poor
+100023,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Poor,Poor,Needs Improvement,Poor
+100024,Ordinary,Acceptable,,Acceptable,Poor,Acceptable,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good
+100025,Green Car,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100026,Green Car,Good,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Excellent,Acceptable,Good,Needs Improvement,Excellent
+100027,Ordinary,Acceptable,Needs Improvement,Good,Excellent,Poor,Needs Improvement,Good,Needs Improvement,Needs Improvement,Poor,Poor,Acceptable,Acceptable
+100028,Green Car,Acceptable,Acceptable,Needs Improvement,Good,Good,Acceptable,Good,Good,Good,Good,Needs Improvement,Poor,Needs Improvement
+100029,Green Car,Acceptable,Excellent,Acceptable,Acceptable,Acceptable,Good,Acceptable,Excellent,Good,Acceptable,Acceptable,Acceptable,Acceptable
+100030,Ordinary,Acceptable,Good,Needs Improvement,Good,Good,Good,Good,Acceptable,Acceptable,Good,Good,Needs Improvement,Excellent
+100031,Ordinary,Good,Poor,Needs Improvement,Good,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Good,Excellent,Poor,Acceptable
+100032,Green Car,Needs Improvement,Poor,Acceptable,Acceptable,Excellent,Acceptable,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable,Needs Improvement
+100033,Green Car,Good,Excellent,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Good,Good,Acceptable,Good,Good,Needs Improvement
+100034,Green Car,Good,Good,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Excellent,Good,Acceptable,Good,Acceptable,Good
+100035,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Excellent,Excellent,Needs Improvement,Acceptable,Acceptable,Good,Acceptable,Poor,Acceptable
+100036,Ordinary,,Needs Improvement,Acceptable,Extremely Poor,Extremely Poor,Good,Needs Improvement,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement
+100037,Ordinary,Acceptable,Poor,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Excellent,Poor,Acceptable,
+100038,Ordinary,Acceptable,Excellent,Good,Excellent,Good,Good,Good,Acceptable,Good,Good,Good,Good,Excellent
+100039,Ordinary,Good,Good,Acceptable,Excellent,Good,Needs Improvement,Good,Good,Good,Acceptable,Needs Improvement,Good,Good
+100040,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Acceptable,Excellent,Acceptable
+100041,Ordinary,Extremely Poor,Needs Improvement,Poor,,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Extremely Poor,Poor,Good
+100042,Ordinary,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Needs Improvement,Good,Good,Acceptable
+100043,Ordinary,Good,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable
+100044,Green Car,Needs Improvement,Poor,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Extremely Poor,Good,Needs Improvement,Poor,Needs Improvement
+100045,Ordinary,Poor,Acceptable,Good,Good,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Excellent
+100046,Green Car,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Poor,Excellent,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Poor
+100047,Green Car,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Poor,Poor,Good,Needs Improvement,Poor
+100048,Green Car,Good,Good,Good,Acceptable,Excellent,Acceptable,Excellent,Excellent,Good,Acceptable,Good,Acceptable,Good
+100049,Ordinary,Acceptable,Excellent,Needs Improvement,Good,Acceptable,Acceptable,Good,Acceptable,Good,Needs Improvement,Excellent,Good,Acceptable
+100050,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Good,Poor,Extremely Poor,Needs Improvement,Acceptable,Acceptable
+100051,Green Car,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Good,Good,Excellent,Good,Excellent,Acceptable
+100052,Green Car,Needs Improvement,Needs Improvement,Excellent,Good,Good,Excellent,Needs Improvement,Excellent,Excellent,Acceptable,,Acceptable,Needs Improvement
+100053,Green Car,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor,,Needs Improvement,Acceptable,Acceptable
+100054,Ordinary,Good,Acceptable,Acceptable,Acceptable,Good,Excellent,Extremely Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Excellent
+100055,Ordinary,Acceptable,Needs Improvement,Poor,Acceptable,Extremely Poor,Poor,Extremely Poor,Acceptable,Extremely Poor,Needs Improvement,Poor,Acceptable,Acceptable
+100056,Green Car,Poor,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement,Good,Good,Acceptable,Needs Improvement,Needs Improvement
+100057,Green Car,Acceptable,Good,Good,Good,Good,Needs Improvement,Good,Poor,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement
+100058,Ordinary,Excellent,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Good,Excellent,Good,Excellent,Needs Improvement
+100059,Green Car,Good,Good,Good,Acceptable,Acceptable,Good,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Poor
+100060,Green Car,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Poor
+100061,Green Car,Excellent,Acceptable,Acceptable,Acceptable,Excellent,Good,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Good,Good
+100062,Ordinary,Poor,Poor,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Poor,Needs Improvement,Extremely Poor,Acceptable,Acceptable,Poor,Good
+100063,Green Car,Good,Needs Improvement,Acceptable,Acceptable,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement
+100064,Ordinary,Acceptable,Good,Needs Improvement,Excellent,Excellent,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Good
+100065,Green Car,Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement,Poor,Poor,Acceptable,Needs Improvement
+100066,Green Car,Acceptable,Acceptable,Good,Excellent,Needs Improvement,Needs Improvement,Excellent,Acceptable,Good,Extremely Poor,Acceptable,Good,Good
+100067,Ordinary,Extremely Poor,Good,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,,Poor,Needs Improvement,Acceptable,Poor,Needs Improvement
+100068,Ordinary,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Excellent,Good,Good,Good,Acceptable,Excellent,Good,Excellent
+100069,Ordinary,Good,Good,Good,Excellent,Acceptable,Excellent,Good,Excellent,Acceptable,Excellent,Good,Needs Improvement,Excellent
+100070,Green Car,Needs Improvement,Good,Acceptable,Acceptable,Excellent,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Good
+100071,Green Car,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good
+100072,Ordinary,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Good,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Good
+100073,Ordinary,,Good,Poor,Excellent,Acceptable,Good,,Excellent,Excellent,Acceptable,Good,Good,Good
+100074,Ordinary,Good,Excellent,Excellent,Excellent,Acceptable,Acceptable,Good,Acceptable,Excellent,Acceptable,Acceptable,Needs Improvement,Good
+100075,Green Car,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Excellent,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement
+100076,Green Car,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Good,Good,Acceptable,Excellent,Good,Needs Improvement,Good,Good
+100077,Green Car,Good,Acceptable,Acceptable,Acceptable,Good,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Needs Improvement,Good
+100078,Ordinary,Extremely Poor,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Acceptable,Poor
+100079,Ordinary,,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Excellent,Good,Acceptable,Extremely Poor,Good,Excellent
+100080,Green Car,Acceptable,Acceptable,Poor,Excellent,Acceptable,Excellent,Poor,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Poor
+100081,Green Car,Acceptable,Acceptable,Extremely Poor,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Needs Improvement
+100082,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Excellent,Good,Needs Improvement,Acceptable,Acceptable,Good
+100083,Ordinary,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Good,Needs Improvement
+100084,Ordinary,Needs Improvement,Good,Excellent,Excellent,Poor,Good,Acceptable,Acceptable,Good,Good,Needs Improvement,Good,Excellent
+100085,Ordinary,Good,Acceptable,Excellent,Good,Acceptable,,,Acceptable,Acceptable,Good,Good,Good,Good
+100086,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Poor,Poor,Good,Poor,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement
+100087,Ordinary,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Excellent,Poor,Acceptable,Needs Improvement,,,Acceptable,Poor
+100088,Green Car,Good,Acceptable,Good,Good,Acceptable,Good,Excellent,Acceptable,Acceptable,Poor,Excellent,Acceptable,Acceptable
+100089,Green Car,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Excellent,Poor,
+100090,Ordinary,Poor,,Extremely Poor,Acceptable,Good,Needs Improvement,Extremely Poor,Acceptable,Acceptable,Poor,Acceptable,Extremely Poor,Poor
+100091,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent,Needs Improvement,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100092,Ordinary,Good,Excellent,Excellent,Needs Improvement,Good,Good,Good,Good,Good,Good,Good,Acceptable,Needs Improvement
+100093,Ordinary,Acceptable,Needs Improvement,Good,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement
+100094,Green Car,Acceptable,Acceptable,Poor,Acceptable,Needs Improvement,Good,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Poor,Acceptable
+100095,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,,Acceptable,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100096,Green Car,Needs Improvement,Needs Improvement,Poor,Acceptable,Acceptable,Needs Improvement,Extremely Poor,Acceptable,Poor,Poor,Extremely Poor,Acceptable,Acceptable
+100097,Green Car,Needs Improvement,Acceptable,,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Good,Excellent
+100098,Green Car,Acceptable,Poor,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable
+100099,Ordinary,Extremely Poor,Needs Improvement,Extremely Poor,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Good,Needs Improvement
+100100,Green Car,Good,Poor,Needs Improvement,,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement
+100101,Green Car,Needs Improvement,Good,Acceptable,Acceptable,Good,Good,Acceptable,Needs Improvement,Poor,Good,Good,Acceptable,Acceptable
+100102,Green Car,Needs Improvement,Needs Improvement,,Acceptable,Extremely Poor,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Acceptable,Needs Improvement
+100103,Green Car,Needs Improvement,Acceptable,Good,Good,Good,Excellent,Excellent,Good,Acceptable,Excellent,Good,Excellent,Excellent
+100104,Ordinary,Needs Improvement,Poor,Excellent,Poor,Excellent,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Acceptable,Acceptable
+100105,Green Car,Good,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Excellent,Needs Improvement,Good,Acceptable
+100106,Green Car,Good,Good,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable
+100107,Green Car,Excellent,Excellent,Acceptable,Excellent,Good,Good,Good,Good,Excellent,Good,Needs Improvement,Excellent,Good
+100108,Green Car,Needs Improvement,Poor,Poor,Extremely Poor,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Extremely Poor,Acceptable,Acceptable,Good
+100109,Green Car,Acceptable,Good,Good,Good,Good,Good,Acceptable,Acceptable,Good,Good,Good,Excellent,Acceptable
+100110,Ordinary,Acceptable,Good,Acceptable,Acceptable,Excellent,Acceptable,Needs Improvement,Acceptable,Good,Good,Poor,Acceptable,Good
+100111,Green Car,Acceptable,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Poor,Poor,Needs Improvement,Needs Improvement,Poor,Needs Improvement
+100112,Ordinary,Acceptable,Needs Improvement,Excellent,Acceptable,Poor,Needs Improvement,Good,Good,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable
+100113,Green Car,Needs Improvement,Good,Good,Good,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Excellent,Good
+100114,Green Car,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,,Good,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Good
+100115,Ordinary,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Poor
+100116,Green Car,Poor,Needs Improvement,Acceptable,Needs Improvement,Poor,Excellent,Good,Extremely Poor,Acceptable,Poor,Poor,Excellent,Acceptable
+100117,Green Car,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Good,Needs Improvement,Poor,Poor,Poor,Good,Poor,
+100118,Ordinary,Acceptable,Acceptable,Acceptable,Good,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Good,Acceptable
+100119,Green Car,Needs Improvement,Acceptable,Good,Good,Good,Good,Needs Improvement,Excellent,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement
+100120,Green Car,Excellent,Excellent,Good,Needs Improvement,Excellent,Good,Acceptable,Needs Improvement,,Needs Improvement,Acceptable,Needs Improvement,Good
+100121,Ordinary,Good,Excellent,Acceptable,Acceptable,Needs Improvement,Excellent,Excellent,Acceptable,Good,Acceptable,Good,Good,Acceptable
+100122,Green Car,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good
+100123,Green Car,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Needs Improvement,Good,Excellent,Extremely Poor,Acceptable,Acceptable,Excellent,Acceptable
+100124,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Good,Excellent,Good,Good,Poor,Good
+100125,Ordinary,Good,Good,Acceptable,Good,Good,Excellent,Good,Excellent,Acceptable,Acceptable,Good,Good,Acceptable
+100126,Ordinary,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Good,Good,Acceptable,Acceptable,Excellent,Acceptable,Good
+100127,Ordinary,Needs Improvement,Poor,Poor,Good,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Poor,Needs Improvement,Acceptable
+100128,Ordinary,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good
+100129,Green Car,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Excellent,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable
+100130,Ordinary,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,
+100131,Ordinary,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Good,Acceptable,Poor,Poor
+100132,Green Car,Good,Good,Excellent,Good,Poor,Good,Good,Excellent,Good,Needs Improvement,Good,Good,Excellent
+100133,Green Car,Good,Good,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement
+100134,Ordinary,Excellent,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable
+100135,Green Car,Good,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Poor,Needs Improvement,Good,Needs Improvement,Needs Improvement
+100136,Green Car,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement
+100137,Green Car,Acceptable,Good,Poor,Needs Improvement,Good,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable
+100138,Green Car,Needs Improvement,Acceptable,Good,Good,Good,Good,Acceptable,Good,Good,Acceptable,Needs Improvement,Excellent,Acceptable
+100139,Ordinary,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement
+100140,Ordinary,Excellent,Good,Good,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Good,Poor,Needs Improvement,Poor,Acceptable
+100141,Green Car,Poor,Needs Improvement,,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable
+100142,Ordinary,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Needs Improvement
+100143,Ordinary,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,,Good,Good,Acceptable
+100144,Green Car,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Good,Good
+100145,Ordinary,Excellent,Acceptable,Acceptable,Good,Excellent,Good,Needs Improvement,Needs Improvement,,Good,Good,Excellent,Acceptable
+100146,Green Car,Good,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Extremely Poor,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable
+100147,Ordinary,Poor,Acceptable,Good,Needs Improvement,Needs Improvement,,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement
+100148,Ordinary,Good,Acceptable,Acceptable,Good,Good,Acceptable,Poor,Needs Improvement,Good,Acceptable,,Acceptable,Acceptable
+100149,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Good,Poor,Needs Improvement,Needs Improvement,,Extremely Poor,Extremely Poor,Acceptable,Needs Improvement,Acceptable
+100150,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable
+100151,Ordinary,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Excellent,Acceptable
+100152,Ordinary,Extremely Poor,Poor,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement
+100153,Green Car,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Poor,Extremely Poor,Needs Improvement
+100154,Ordinary,Acceptable,Good,,Acceptable,Excellent,Needs Improvement,Extremely Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable
+100155,Green Car,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,,Good,Needs Improvement,Good,Poor,Needs Improvement,Needs Improvement
+100156,Green Car,Good,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement
+100157,Ordinary,Good,Needs Improvement,Poor,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Excellent,Poor,Acceptable
+100158,Ordinary,Good,Poor,Good,Excellent,Good,Excellent,Acceptable,Excellent,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Excellent
+100159,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good,Good,Good,Good,Acceptable,Needs Improvement,Good,Acceptable,Good
+100160,Ordinary,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Good,Good,Needs Improvement
+100161,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Acceptable,Poor,Acceptable,Poor,Needs Improvement,Good,Good,Acceptable
+100162,Ordinary,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Needs Improvement,Acceptable
+100163,Green Car,Acceptable,Good,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Good,Good,Excellent
+100164,Green Car,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Good,Acceptable,Poor,Good,Good,Acceptable,Needs Improvement
+100165,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Excellent,Acceptable,Poor,Needs Improvement,Acceptable,Acceptable,Poor,Good,Poor,Needs Improvement
+100166,Green Car,Needs Improvement,Acceptable,Acceptable,Poor,Poor,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable
+100167,Ordinary,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent,Poor,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good
+100168,Green Car,Good,Acceptable,Good,Good,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Good,Good,Good
+100169,Ordinary,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor,Poor
+100170,Green Car,Good,Needs Improvement,Good,Acceptable,Good,Acceptable,Acceptable,Poor,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement
+100171,Green Car,Acceptable,Needs Improvement,Excellent,Acceptable,Good,Acceptable,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement
+100172,Green Car,Good,Acceptable,Good,Excellent,Good,Excellent,Excellent,Excellent,Good,Acceptable,Acceptable,Good,Excellent
+100173,Green Car,Excellent,Needs Improvement,Needs Improvement,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Poor,Poor,Needs Improvement,Needs Improvement,Good
+100174,Green Car,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Good,Acceptable,Poor,Good,Needs Improvement,Good,Good
+100175,Green Car,Excellent,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Needs Improvement,Good,Needs Improvement
+100176,Ordinary,Acceptable,Good,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good
+100177,Ordinary,Poor,Poor,Needs Improvement,Poor,Needs Improvement,,Extremely Poor,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Extremely Poor
+100178,Ordinary,Poor,Poor,Poor,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Extremely Poor,Excellent,Excellent,Poor,Acceptable
+100179,Ordinary,,Poor,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Poor,Excellent,Good,Good,Needs Improvement,Acceptable
+100180,Green Car,Needs Improvement,Excellent,Excellent,Acceptable,Good,Excellent,Acceptable,Good,Good,Good,Excellent,Acceptable,Acceptable
+100181,Green Car,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Needs Improvement,
+100182,Ordinary,Needs Improvement,Good,Poor,Acceptable,Excellent,Good,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable
+100183,Green Car,Good,Poor,Needs Improvement,Acceptable,Good,Needs Improvement,Acceptable,Good,Good,Acceptable,Acceptable,Good,Excellent
+100184,Ordinary,Good,Good,Acceptable,Good,Excellent,Acceptable,Good,Good,Acceptable,Good,Excellent,Good,Good
+100185,Ordinary,Needs Improvement,Needs Improvement,Poor,Acceptable,Excellent,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable
+100186,Ordinary,Poor,Needs Improvement,Poor,Acceptable,,Poor,Extremely Poor,Needs Improvement,Poor,Poor,Poor,Poor,Poor
+100187,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Poor,,Extremely Poor,Poor,Acceptable,Acceptable,Acceptable,Acceptable
+100188,Green Car,Excellent,Acceptable,Good,Acceptable,Good,Needs Improvement,Good,Good,Excellent,Acceptable,Acceptable,Good,Good
+100189,Ordinary,Good,Acceptable,Acceptable,Good,Acceptable,Excellent,Excellent,,Excellent,Good,Good,Acceptable,Acceptable
+100190,Ordinary,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Extremely Poor,Needs Improvement
+100191,Green Car,Poor,Needs Improvement,Needs Improvement,Good,Good,Needs Improvement,Acceptable,Acceptable,Good,Acceptable,Poor,Good,Acceptable
+100192,Ordinary,Good,Poor,Acceptable,Good,Good,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor
+100193,Green Car,Good,,Good,Excellent,Poor,Acceptable,Needs Improvement,Good,Good,Needs Improvement,Needs Improvement,Good,
+100194,Green Car,Good,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100195,Green Car,Excellent,Good,Acceptable,Needs Improvement,Good,Needs Improvement,Good,Needs Improvement,Good,Good,Good,Excellent,Good
+100196,Green Car,Poor,Extremely Poor,Acceptable,Extremely Poor,Needs Improvement,Good,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor,Acceptable
+100197,Ordinary,Good,Needs Improvement,Good,Acceptable,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100198,Ordinary,Excellent,Good,Excellent,Excellent,Excellent,Needs Improvement,Excellent,Excellent,Excellent,Excellent,Excellent,Good,
+100199,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Poor,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable,Excellent
+100200,Ordinary,Acceptable,Acceptable,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Poor,Excellent,Needs Improvement,Poor,Acceptable
+100201,Ordinary,Good,Acceptable,Needs Improvement,Good,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Acceptable
+100202,Green Car,Acceptable,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Poor,Extremely Poor,Acceptable,Needs Improvement,Excellent,Needs Improvement,Acceptable
+100203,Green Car,Needs Improvement,Poor,Acceptable,Acceptable,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Poor,Poor
+100204,Ordinary,Needs Improvement,Needs Improvement,Good,Needs Improvement,Good,Acceptable,Acceptable,Good,Good,Good,Good,Good,Excellent
+100205,Green Car,Good,Good,Acceptable,Good,Excellent,Good,Good,Good,Excellent,Excellent,Good,Good,Good
+100206,Green Car,Poor,Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement
+100207,Ordinary,Acceptable,Needs Improvement,Acceptable,Good,Good,Poor,Good,Excellent,Excellent,Acceptable,Good,Acceptable,Good
+100208,Ordinary,Excellent,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement
+100209,Ordinary,Excellent,Excellent,Good,Acceptable,Good,Acceptable,Good,Excellent,Acceptable,Acceptable,Good,Needs Improvement,Acceptable
+100210,Ordinary,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement
+100211,Green Car,Poor,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement,Good,Poor,Poor,Poor,Needs Improvement,Poor,Poor
+100212,Ordinary,Acceptable,Good,Good,Acceptable,Good,Good,Good,Acceptable,Good,Acceptable,Acceptable,Excellent,Acceptable
+100213,Green Car,,Needs Improvement,Excellent,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Excellent,Needs Improvement,Poor,Acceptable,Acceptable
+100214,Ordinary,Acceptable,Excellent,Excellent,Acceptable,Excellent,Excellent,Good,Acceptable,Good,Good,Good,Excellent,Excellent
+100215,Green Car,Good,Needs Improvement,Poor,Poor,Good,Excellent,Acceptable,Good,Poor,Acceptable,Acceptable,Needs Improvement,Good
+100216,Ordinary,Good,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Good,Acceptable,Acceptable
+100217,Ordinary,Needs Improvement,Good,Good,Acceptable,Acceptable,Good,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement
+100218,Ordinary,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Extremely Poor,Poor,Poor,Poor,Poor,Needs Improvement
+100219,Green Car,Poor,Acceptable,Extremely Poor,Poor,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,,Good
+100220,Ordinary,Good,Good,Good,Acceptable,Poor,Good,Poor,Excellent,Poor,Acceptable,Acceptable,,Needs Improvement
+100221,Ordinary,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Acceptable,Needs Improvement,Poor,Poor,Good,Poor,Poor,Needs Improvement,Extremely Poor
+100222,Ordinary,Excellent,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Poor,Poor,Poor,Good,Needs Improvement
+100223,Ordinary,Poor,Needs Improvement,Good,Good,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Good,Needs Improvement
+100224,Ordinary,Acceptable,Excellent,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Good,,,Acceptable,Excellent,Excellent
+100225,Green Car,Good,Needs Improvement,Extremely Poor,Acceptable,Good,Acceptable,Poor,Good,Needs Improvement,Acceptable,Acceptable,Good,Acceptable
+100226,Green Car,Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Good,Good,Good,Acceptable,Excellent,Needs Improvement
+100227,Green Car,Acceptable,Poor,Acceptable,,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Good,Needs Improvement,Poor
+100228,Ordinary,Poor,Good,Acceptable,Acceptable,Poor,Acceptable,Poor,Good,Acceptable,Acceptable,Good,Acceptable,Good
+100229,Ordinary,Good,Acceptable,Poor,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Poor
+100230,Ordinary,Acceptable,Good,Needs Improvement,Excellent,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Good,Needs Improvement
+100231,Ordinary,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,,Good,Good,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100232,Green Car,Poor,Acceptable,Acceptable,Poor,Excellent,Excellent,Needs Improvement,Acceptable,Excellent,Acceptable,Acceptable,Acceptable,Acceptable
+100233,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Poor,Acceptable,Poor,Acceptable,Poor,Poor,Poor,Poor
+100234,Ordinary,Acceptable,Acceptable,Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor
+100235,Ordinary,Good,Good,Acceptable,Good,Good,Good,Good,Good,Excellent,Good,Acceptable,Good,Excellent
+100236,Green Car,Acceptable,Needs Improvement,Good,Good,Acceptable,Acceptable,Good,Excellent,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement
+100237,Ordinary,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Excellent,Good,Excellent,Good,Good,Acceptable,Needs Improvement,Excellent
+100238,Ordinary,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good,Needs Improvement,,Poor
+100239,Green Car,Good,Excellent,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Good,Acceptable,
+100240,Green Car,Poor,Poor,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Acceptable,Good,Good,Acceptable,Acceptable
+100241,Ordinary,Excellent,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Excellent,Needs Improvement,Good,Acceptable,Good,Acceptable,Needs Improvement
+100242,Green Car,Acceptable,Poor,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Good,Good,Acceptable,Good,Needs Improvement,Good
+100243,Ordinary,Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Poor,Acceptable,Poor
+100244,Green Car,Poor,Good,Acceptable,Acceptable,Good,Acceptable,Good,Acceptable,Excellent,Acceptable,Good,Acceptable,Needs Improvement
+100245,Green Car,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good
+100246,Ordinary,,Poor,Poor,Poor,,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Poor
+100247,Green Car,Good,Good,Good,Excellent,Excellent,,Excellent,Excellent,Good,Excellent,Excellent,Excellent,Acceptable
+100248,Green Car,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Good,Good,Good,Poor,Needs Improvement,Acceptable,Excellent,Needs Improvement
+100249,Ordinary,Good,Needs Improvement,Needs Improvement,Acceptable,Excellent,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Acceptable,Good,Good
+100250,Green Car,Needs Improvement,Poor,Good,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement
+100251,Green Car,Acceptable,Acceptable,Needs Improvement,Excellent,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Excellent,Poor,Needs Improvement
+100252,Green Car,Good,Acceptable,Acceptable,Acceptable,Good,Good,Good,Acceptable,,Excellent,Acceptable,Acceptable,Excellent
+100253,Green Car,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Needs Improvement,,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable
+100254,Green Car,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Good,Acceptable,Poor,,Good,Acceptable,Poor,Excellent
+100255,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Good,Needs Improvement,Poor,Acceptable,Poor,Acceptable,Needs Improvement,Poor
+100256,Ordinary,Acceptable,,Good,Poor,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Needs Improvement,Poor
+100257,Ordinary,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable
+100258,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Excellent,Acceptable
+100259,Ordinary,Needs Improvement,Poor,Poor,Acceptable,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Poor,Acceptable
+100260,Green Car,Needs Improvement,Good,Excellent,Acceptable,Good,Good,Acceptable,Good,Good,Needs Improvement,Good,Good,Good
+100261,Green Car,Extremely Poor,Extremely Poor,,Needs Improvement,Poor,Extremely Poor,Extremely Poor,Poor,Poor,Extremely Poor,Extremely Poor,Poor,Poor
+100262,Ordinary,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Good,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement
+100263,Green Car,Acceptable,Excellent,Good,Acceptable,Acceptable,Good,Excellent,Excellent,Excellent,Acceptable,Acceptable,Acceptable,Excellent
+100264,Green Car,Good,Acceptable,Acceptable,Acceptable,Excellent,Needs Improvement,Acceptable,Acceptable,Excellent,Acceptable,Acceptable,Good,Acceptable
+100265,Ordinary,Acceptable,Needs Improvement,Needs Improvement,,Needs Improvement,Poor,Good,Needs Improvement,Acceptable,Good,Good,Good,Acceptable
+100266,Ordinary,Acceptable,Good,Excellent,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Good
+100267,Green Car,Good,Acceptable,Needs Improvement,Good,Good,Acceptable,Needs Improvement,Poor,Good,,,Good,Good
+100268,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Poor,Acceptable,Poor,Good,Acceptable,Extremely Poor,Needs Improvement
+100269,Ordinary,Good,Good,Acceptable,Poor,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Good,Excellent,Good,Acceptable
+100270,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Excellent,Good,Excellent,Good,Excellent,Acceptable,Needs Improvement,Needs Improvement,Good,Needs Improvement
+100271,Ordinary,Needs Improvement,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100272,Green Car,Good,Needs Improvement,Good,Excellent,Excellent,Good,Good,Acceptable,Good,Good,Excellent,Excellent,Good
+100273,Green Car,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Acceptable,Good,Good,Good,Good,Acceptable,Needs Improvement,Acceptable
+100274,Ordinary,Good,Acceptable,Excellent,Good,Good,Good,Good,Acceptable,Excellent,Acceptable,Good,Good,Excellent
+100275,Ordinary,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Good,Good
+100276,Ordinary,Good,Good,Acceptable,Excellent,Excellent,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Excellent,Good
+100277,Green Car,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,,Poor,Acceptable,Acceptable,Acceptable,Acceptable
+100278,Ordinary,Poor,Needs Improvement,Acceptable,Excellent,Needs Improvement,Acceptable,Good,Excellent,Acceptable,Excellent,Acceptable,Acceptable,Acceptable
+100279,Green Car,Acceptable,Extremely Poor,Acceptable,Poor,Poor,,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Good
+100280,Ordinary,Acceptable,Acceptable,Needs Improvement,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Needs Improvement
+100281,Green Car,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Poor,Acceptable,Good
+100282,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Good,Needs Improvement,Extremely Poor,Extremely Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable
+100283,Ordinary,Poor,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Extremely Poor
+100284,Green Car,Poor,Acceptable,Poor,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Poor,Good,Acceptable
+100285,Ordinary,Needs Improvement,Poor,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Excellent,Acceptable,Acceptable,,Good
+100286,Green Car,Acceptable,Poor,Excellent,Acceptable,Excellent,Good,Acceptable,Good,Good,Good,Good,Good,Acceptable
+100287,Green Car,Acceptable,Poor,Acceptable,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement
+100288,Green Car,Acceptable,Good,Good,Excellent,Acceptable,Excellent,Acceptable,Excellent,Good,Needs Improvement,Acceptable,Good,Excellent
+100289,Ordinary,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Poor,Needs Improvement,Poor
+100290,Green Car,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Excellent,Excellent,Acceptable,Needs Improvement,Poor,Extremely Poor
+100291,Green Car,,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Poor,Good
+100292,Green Car,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Excellent,Excellent,Poor,Poor
+100293,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,,Acceptable,Good,Excellent,Excellent,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100294,Green Car,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable
+100295,Ordinary,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Excellent,Needs Improvement,Needs Improvement,Good,Excellent
+100296,Ordinary,Excellent,Excellent,Needs Improvement,Poor,Good,Acceptable,Excellent,Excellent,Good,Acceptable,Acceptable,Good,Good
+100297,Ordinary,Poor,Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Acceptable
+100298,Green Car,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Acceptable,,,Acceptable
+100299,Ordinary,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Poor,Acceptable,Acceptable,Poor
+100300,Ordinary,Acceptable,Acceptable,Good,Excellent,,Poor,Good,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Good
+100301,Ordinary,Needs Improvement,Good,Poor,Excellent,Excellent,Good,Good,Acceptable,Good,Excellent,Needs Improvement,Acceptable,Excellent
+100302,Green Car,Acceptable,Acceptable,Needs Improvement,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable
+100303,Ordinary,Good,Good,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good,Good
+100304,Green Car,Needs Improvement,Poor,Acceptable,Poor,Acceptable,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable
+100305,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Excellent,Excellent,Acceptable,Acceptable,
+100306,Ordinary,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable,Excellent,Needs Improvement,Excellent,Acceptable,Good,Acceptable,Good
+100307,Green Car,Needs Improvement,Needs Improvement,Good,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Acceptable,Excellent,Acceptable,Acceptable,Needs Improvement,Acceptable
+100308,Green Car,Good,Good,Acceptable,Acceptable,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Excellent,Good
+100309,Ordinary,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Good,Excellent,Excellent
+100310,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good,Acceptable,Good,Needs Improvement,Extremely Poor,Acceptable
+100311,Green Car,Acceptable,Poor,Extremely Poor,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Needs Improvement,Excellent,Acceptable,Poor
+100312,Ordinary,Poor,Acceptable,Poor,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable,Poor,,Acceptable,Needs Improvement
+100313,Green Car,Good,Acceptable,Good,Good,Excellent,Excellent,Acceptable,Acceptable,Excellent,Poor,Good,Good,Needs Improvement
+100314,Green Car,Good,Good,Acceptable,Needs Improvement,Acceptable,Excellent,,Good,Acceptable,Good,Good,Acceptable,Good
+100315,Green Car,Acceptable,Good,Poor,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Excellent,Good,Acceptable,Good,Needs Improvement
+100316,Ordinary,Poor,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Poor,Poor
+100317,Ordinary,Good,Good,Good,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Good
+100318,Green Car,Acceptable,Poor,Poor,Good,Acceptable,Acceptable,Good,Good,,Poor,Acceptable,Poor,Good
+100319,Ordinary,Good,Good,Poor,Needs Improvement,Good,Acceptable,Good,Acceptable,Acceptable,Poor,Good,Acceptable,Acceptable
+100320,Green Car,Acceptable,Good,Needs Improvement,Good,Acceptable,Good,Good,Good,Acceptable,Needs Improvement,Good,Poor,Poor
+100321,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable
+100322,Ordinary,Good,Needs Improvement,Acceptable,Good,Poor,Needs Improvement,Good,Acceptable,Poor,Good,Good,Needs Improvement,Needs Improvement
+100323,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Excellent,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable
+100324,Green Car,Needs Improvement,Excellent,Good,Acceptable,Acceptable,Poor,Good,Needs Improvement,Acceptable,Acceptable,Good,Acceptable,Needs Improvement
+100325,Green Car,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Acceptable,Extremely Poor,Acceptable,Good,Needs Improvement
+100326,Green Car,Good,Excellent,Acceptable,Acceptable,Excellent,Acceptable,Good,Excellent,Excellent,Good,Excellent,Acceptable,Acceptable
+100327,Ordinary,Good,,Acceptable,Needs Improvement,,Acceptable,Needs Improvement,Good,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement
+100328,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100329,Ordinary,Poor,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Poor,Good,Needs Improvement
+100330,Ordinary,Good,Good,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Excellent
+100331,Ordinary,Acceptable,Excellent,Excellent,Acceptable,Acceptable,Excellent,Acceptable,Acceptable,Good,Excellent,Excellent,Excellent,Acceptable
+100332,Green Car,Excellent,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement
+100333,Ordinary,Acceptable,Needs Improvement,Acceptable,,Acceptable,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement
+100334,Ordinary,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement
+100335,Green Car,Good,Good,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement
+100336,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable
+100337,Ordinary,Good,Good,Good,Poor,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable
+100338,Green Car,Acceptable,Good,Good,Acceptable,Poor,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Poor,Poor,Acceptable
+100339,Ordinary,Good,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Acceptable,Good,Excellent,Needs Improvement
+100340,Green Car,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Good
+100341,Ordinary,Acceptable,,Acceptable,Poor,Good,Poor,,Needs Improvement,Good,Acceptable,Acceptable,Poor,Needs Improvement
+100342,Green Car,Poor,Needs Improvement,Needs Improvement,Acceptable,Poor,Good,Good,Acceptable,Good,Poor,Poor,Needs Improvement,Good
+100343,Ordinary,Needs Improvement,Good,Needs Improvement,Poor,Poor,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Good,Needs Improvement
+100344,Ordinary,Acceptable,Acceptable,Good,Good,Needs Improvement,Acceptable,Acceptable,Good,Excellent,Excellent,Good,Excellent,Needs Improvement
+100345,Ordinary,Excellent,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good,Good,Needs Improvement,Good,Acceptable,Good
+100346,Green Car,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Good,Excellent,Good,Good,Needs Improvement,Excellent,Good,Needs Improvement
+100347,Ordinary,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good
+100348,Ordinary,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Good,Excellent,,Good,Needs Improvement,Needs Improvement,Good
+100349,Ordinary,Needs Improvement,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Extremely Poor,Poor,Needs Improvement,Good,Extremely Poor
+100350,Green Car,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Extremely Poor,Extremely Poor,Poor,Poor,Poor,Extremely Poor,Acceptable
+100351,Green Car,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Good,Good,Needs Improvement,Good,Needs Improvement,Excellent,Excellent,Excellent
+100352,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Poor,Needs Improvement,,Acceptable,Poor
+100353,Green Car,Poor,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100354,Green Car,Acceptable,,Needs Improvement,Good,Good,Acceptable,Good,Acceptable,Needs Improvement,Good,Acceptable,Excellent,Acceptable
+100355,Green Car,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Poor,Poor
+100356,Ordinary,,Needs Improvement,Acceptable,Acceptable,Poor,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable
+100357,Ordinary,Good,Acceptable,Excellent,Excellent,Acceptable,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100358,Ordinary,Needs Improvement,Poor,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100359,Green Car,Acceptable,Extremely Poor,Extremely Poor,Poor,Extremely Poor,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Extremely Poor,Poor,Poor
+100360,Green Car,Acceptable,Needs Improvement,Good,Needs Improvement,Good,Acceptable,Good,Good,Good,Good,Acceptable,Good,Excellent
+100361,Green Car,Needs Improvement,Poor,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Poor,Needs Improvement
+100362,Ordinary,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Extremely Poor,Extremely Poor,Poor,Needs Improvement,Extremely Poor
+100363,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Good,Poor,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable
+100364,Ordinary,Poor,Needs Improvement,Good,Needs Improvement,Good,Poor,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent,Good,Acceptable
+100365,Ordinary,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor
+100366,Green Car,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Excellent,Acceptable,Good,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable
+100367,Ordinary,Needs Improvement,Good,Acceptable,Excellent,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Acceptable,Good
+100368,Ordinary,,Acceptable,Good,Excellent,Good,Excellent,Acceptable,Acceptable,Good,Acceptable,Excellent,Needs Improvement,Excellent
+100369,Ordinary,Good,Acceptable,,Good,Good,Acceptable,Acceptable,Excellent,,Excellent,Good,Needs Improvement,Excellent
+100370,Ordinary,Poor,,Needs Improvement,Poor,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100371,Ordinary,Needs Improvement,Acceptable,Good,Excellent,Good,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable
+100372,Green Car,Acceptable,Acceptable,Needs Improvement,Good,,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable,Acceptable,Poor
+100373,Green Car,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Excellent,Extremely Poor,Acceptable,Acceptable,
+100374,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Good,Acceptable,Acceptable,Poor,Poor,Acceptable,Extremely Poor,Poor
+100375,Ordinary,Good,Good,Good,Excellent,Good,Needs Improvement,Good,Acceptable,Excellent,Good,Acceptable,Good,Acceptable
+100376,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Extremely Poor,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Excellent,Acceptable,Good
+100377,Green Car,Excellent,Needs Improvement,Excellent,Needs Improvement,Excellent,Acceptable,,Poor,Excellent,Acceptable,Excellent,Acceptable,Good
+100378,Green Car,Poor,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Good,Excellent,Good,Acceptable,Needs Improvement,Excellent,Needs Improvement
+100379,Green Car,Excellent,Acceptable,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Good,Acceptable,Needs Improvement
+100380,Green Car,Poor,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Excellent
+100381,Green Car,Acceptable,,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement
+100382,Ordinary,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Acceptable
+100383,Ordinary,Good,Poor,Needs Improvement,Acceptable,Good,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Good,,Acceptable
+100384,Green Car,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Needs Improvement,Poor,Poor,Extremely Poor,Needs Improvement,Poor,Poor,Acceptable
+100385,Ordinary,Acceptable,Acceptable,Needs Improvement,Poor,Good,Acceptable,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable
+100386,Ordinary,Acceptable,,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good,,Poor,Needs Improvement,Acceptable
+100387,Ordinary,Good,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Excellent,Excellent,Excellent,Acceptable,Acceptable,Needs Improvement,Excellent
+100388,Ordinary,Poor,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Acceptable
+100389,Green Car,Poor,Needs Improvement,Poor,Needs Improvement,Excellent,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Extremely Poor,Needs Improvement
+100390,Ordinary,Needs Improvement,Excellent,Excellent,Acceptable,Acceptable,Needs Improvement,Acceptable,Excellent,Needs Improvement,Acceptable,Good,Acceptable,Acceptable
+100391,Ordinary,Excellent,Good,Good,Excellent,Good,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good
+100392,Green Car,Good,Acceptable,Good,Acceptable,Excellent,Needs Improvement,Good,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Acceptable
+100393,Green Car,Poor,Acceptable,Needs Improvement,Needs Improvement,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Acceptable,Acceptable,Good
+100394,Ordinary,Needs Improvement,Good,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100395,Ordinary,Needs Improvement,Good,,Needs Improvement,Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable
+100396,Ordinary,Excellent,Good,Acceptable,Good,Excellent,Excellent,Excellent,Acceptable,Good,Good,Acceptable,Good,Acceptable
+100397,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Good
+100398,Green Car,Good,Needs Improvement,Good,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Good,Poor,Needs Improvement
+100399,Green Car,Acceptable,Needs Improvement,Good,Acceptable,Good,Needs Improvement,Acceptable,Excellent,Acceptable,Acceptable,Good,,Needs Improvement
+100400,Ordinary,Poor,Acceptable,Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100401,Ordinary,Good,Acceptable,Needs Improvement,Poor,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Acceptable,Acceptable
+100402,Ordinary,Good,Good,Poor,Acceptable,Extremely Poor,Needs Improvement,Good,Needs Improvement,Acceptable,Poor,Needs Improvement,Good,Needs Improvement
+100403,Ordinary,Good,Acceptable,Excellent,Acceptable,Good,Excellent,Good,Acceptable,Acceptable,Good,Good,Excellent,Excellent
+100404,Ordinary,Good,Good,Needs Improvement,Acceptable,Good,Acceptable,Good,Excellent,Excellent,Acceptable,Acceptable,Acceptable,Good
+100405,Green Car,Needs Improvement,Poor,Excellent,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Good,Acceptable,Needs Improvement
+100406,Green Car,Good,Good,Acceptable,Acceptable,Needs Improvement,Excellent,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Needs Improvement,Needs Improvement
+100407,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Acceptable
+100408,Green Car,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable,Excellent,Needs Improvement,Acceptable
+100409,Green Car,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Extremely Poor,Needs Improvement,Excellent,Acceptable,Poor,Needs Improvement,Poor
+100410,Ordinary,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Poor,Excellent,Acceptable,Poor,Acceptable,Good,Needs Improvement
+100411,Ordinary,Excellent,Acceptable,Good,Good,Poor,Needs Improvement,Acceptable,Poor,Acceptable,Poor,Acceptable,Good,Needs Improvement
+100412,Ordinary,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,,Poor,Poor,Needs Improvement,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement
+100413,Green Car,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable,Good,Acceptable,Needs Improvement
+100414,Ordinary,Acceptable,Needs Improvement,Acceptable,,Good,Good,Acceptable,Good,Acceptable,Acceptable,Good,Good,Acceptable
+100415,Green Car,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Acceptable
+100416,Green Car,Good,Good,Acceptable,Acceptable,Acceptable,Excellent,Acceptable,Good,Excellent,Excellent,Good,Good,Good
+100417,Ordinary,Acceptable,Good,Good,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Excellent,,Acceptable,Acceptable,Good
+100418,Green Car,Acceptable,Needs Improvement,Good,,Good,Good,Poor,Good,Good,Acceptable,Good,Good,Good
+100419,Green Car,Needs Improvement,Good,Needs Improvement,Good,Good,Acceptable,Acceptable,Excellent,Acceptable,Needs Improvement,Excellent,Acceptable,Good
+100420,Green Car,Good,Acceptable,Needs Improvement,Poor,Acceptable,Good,Needs Improvement,Needs Improvement,Poor,Acceptable,Poor,Acceptable,Good
+100421,Green Car,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Acceptable
+100422,Ordinary,Acceptable,Acceptable,Good,Good,Acceptable,Acceptable,Good,Acceptable,Good,Good,Good,Acceptable,
+100423,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Good,Poor,Extremely Poor,Needs Improvement,Poor
+100424,Green Car,Good,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good,Good,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good
+100425,Green Car,,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Extremely Poor,Poor,Poor
+100426,Ordinary,Acceptable,Excellent,Acceptable,Excellent,Good,Needs Improvement,Excellent,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100427,Ordinary,Acceptable,Good,Good,Acceptable,Acceptable,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Excellent,Needs Improvement,Good
+100428,Ordinary,Needs Improvement,Needs Improvement,Good,Good,Good,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement
+100429,Green Car,Acceptable,,Needs Improvement,Poor,Poor,Needs Improvement,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable
+100430,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Good,Excellent,Acceptable,Acceptable,Good,Good,Excellent,Needs Improvement,Poor,Good
+100431,Ordinary,Acceptable,Good,,Excellent,Acceptable,Good,Good,Good,Good,Good,Excellent,Good,Excellent
+100432,Green Car,Good,Good,Acceptable,Acceptable,Acceptable,Excellent,Good,Good,Good,Needs Improvement,Excellent,Excellent,Excellent
+100433,Green Car,Acceptable,Good,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100434,Ordinary,Acceptable,Acceptable,Needs Improvement,Excellent,Excellent,Excellent,Good,Excellent,Good,Excellent,Good,Acceptable,Good
+100435,Green Car,Acceptable,Poor,Good,Acceptable,Excellent,Good,Good,Excellent,Excellent,Acceptable,Needs Improvement,Acceptable,Good
+100436,Green Car,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Excellent,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100437,Green Car,Poor,Acceptable,Needs Improvement,Needs Improvement,Good,Good,Acceptable,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Good
+100438,Green Car,Needs Improvement,Acceptable,Acceptable,Acceptable,Poor,Acceptable,Needs Improvement,,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable
+100439,Green Car,Poor,Good,Good,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Acceptable,Excellent,Needs Improvement,Needs Improvement,Good
+100440,Ordinary,Excellent,Acceptable,Good,Excellent,Excellent,Excellent,Needs Improvement,Acceptable,Acceptable,Acceptable,Excellent,Excellent,Excellent
+100441,Ordinary,Needs Improvement,Good,Poor,Acceptable,Good,Poor,Good,Excellent,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100442,Ordinary,Good,Needs Improvement,Good,Poor,Needs Improvement,Needs Improvement,Good,Needs Improvement,Poor,Extremely Poor,Acceptable,Needs Improvement,Poor
+100443,Green Car,Good,Acceptable,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Good
+100444,Green Car,Good,Needs Improvement,Good,Good,Excellent,Good,Good,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement
+100445,Green Car,Needs Improvement,Poor,Acceptable,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Excellent,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement
+100446,Ordinary,Acceptable,Good,Excellent,Extremely Poor,Good,Good,Needs Improvement,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement
+100447,Green Car,Excellent,,Excellent,Acceptable,Excellent,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent
+100448,Ordinary,Extremely Poor,Poor,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor
+100449,Ordinary,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable,Good,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement
+100450,Green Car,Excellent,Acceptable,Good,Excellent,Good,Good,Needs Improvement,Acceptable,Good,Acceptable,Good,Acceptable,Excellent
+100451,Green Car,Good,Good,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Good,Good,Good,Good,Acceptable
+100452,Green Car,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Poor
+100453,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable
+100454,Ordinary,Extremely Poor,Poor,Needs Improvement,Acceptable,Poor,Poor,Poor,Extremely Poor,Needs Improvement,Needs Improvement,Good,Poor,Needs Improvement
+100455,Green Car,Excellent,Needs Improvement,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Excellent,Good,Good,Good,Needs Improvement
+100456,Ordinary,Good,Acceptable,Good,Good,Acceptable,Acceptable,Good,Acceptable,Poor,Needs Improvement,Acceptable,Excellent,Good
+100457,Ordinary,Acceptable,Good,Excellent,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Excellent,Acceptable,Excellent,Poor
+100458,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Acceptable,Acceptable,Poor,Poor,Acceptable,Needs Improvement,Poor
+100459,Green Car,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement
+100460,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100461,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Good,Good,Good,Excellent,Good,Excellent
+100462,Ordinary,Poor,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Acceptable
+100463,Ordinary,Excellent,Acceptable,Good,Good,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Good
+100464,Green Car,Good,Needs Improvement,Acceptable,Acceptable,Good,Good,Poor,Acceptable,Good,Acceptable,Excellent,Acceptable,Acceptable
+100465,Green Car,Excellent,,Good,Excellent,Excellent,Acceptable,Acceptable,Acceptable,Excellent,Acceptable,Needs Improvement,Good,Excellent
+100466,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Good
+100467,Green Car,Needs Improvement,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,Poor,,Needs Improvement
+100468,Ordinary,Poor,Poor,Acceptable,Poor,Poor,Acceptable,Acceptable,Poor,Needs Improvement,,Needs Improvement,Good,Acceptable
+100469,Ordinary,Poor,Poor,Good,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Extremely Poor,Acceptable
+100470,Ordinary,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Extremely Poor,Acceptable,Acceptable,Acceptable,Poor,Acceptable,Poor
+100471,Green Car,Acceptable,Excellent,Excellent,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Excellent,Acceptable
+100472,Green Car,Acceptable,Excellent,Acceptable,Acceptable,Needs Improvement,,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor
+100473,Ordinary,Acceptable,Excellent,Acceptable,Good,Excellent,Acceptable,Acceptable,Good,Acceptable,Good,Excellent,Acceptable,Acceptable
+100474,Ordinary,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Needs Improvement,,Acceptable
+100475,Ordinary,Good,Good,Acceptable,Excellent,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Excellent,Good,Excellent
+100476,Green Car,Extremely Poor,Poor,Poor,Good,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Poor
+100477,Ordinary,Acceptable,Needs Improvement,Good,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Poor,Good,,Good,Needs Improvement
+100478,Green Car,Needs Improvement,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Acceptable,Poor
+100479,Green Car,Good,Acceptable,Acceptable,Excellent,Excellent,Excellent,Good,Good,Good,Acceptable,Excellent,Needs Improvement,Good
+100480,Ordinary,Good,Acceptable,Good,Acceptable,Acceptable,Good,Excellent,Acceptable,Needs Improvement,Needs Improvement,Good,Good,Poor
+100481,Ordinary,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Good,Good,Acceptable,Good,Acceptable,Needs Improvement
+100482,Green Car,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Poor,Acceptable,Good,Acceptable,Acceptable
+100483,Ordinary,Needs Improvement,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable
+100484,Ordinary,Excellent,Acceptable,Good,Acceptable,Good,Good,Acceptable,Good,Good,Acceptable,Excellent,Acceptable,Acceptable
+100485,Green Car,Needs Improvement,Good,Excellent,Acceptable,Excellent,Good,Good,Excellent,Good,Acceptable,Acceptable,Good,Excellent
+100486,Ordinary,Poor,Poor,Poor,Poor,Acceptable,Poor,Needs Improvement,Acceptable,Poor,Good,Good,Acceptable,Acceptable
+100487,Green Car,Needs Improvement,Poor,Needs Improvement,Acceptable,Good,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable
+100488,Ordinary,Good,Good,Excellent,Needs Improvement,Excellent,Good,Acceptable,Good,Good,Good,Good,Acceptable,Acceptable
+100489,Green Car,Excellent,Excellent,Excellent,Good,Excellent,Excellent,Excellent,Acceptable,Excellent,Acceptable,Good,Good,Excellent
+100490,Green Car,Needs Improvement,Acceptable,Poor,Poor,Poor,Acceptable,Poor,Poor,Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100491,Ordinary,Acceptable,Acceptable,Poor,Good,Poor,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable
+100492,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Good,Good,Acceptable,Excellent,Good,Acceptable,Good,Acceptable,Needs Improvement
+100493,Ordinary,Good,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Excellent,Needs Improvement,Good,Good,Excellent,Needs Improvement
+100494,Ordinary,,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,,Acceptable,Needs Improvement
+100495,Ordinary,Acceptable,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Good,Good,Acceptable,Acceptable,Acceptable,Excellent,Good
+100496,Green Car,Good,Good,Good,Acceptable,Excellent,,Excellent,Excellent,Good,Excellent,Excellent,Excellent,Good
+100497,Ordinary,Acceptable,Acceptable,Good,Acceptable,Good,Extremely Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable
+100498,Green Car,Good,Acceptable,Excellent,Acceptable,Needs Improvement,Good,Extremely Poor,Needs Improvement,Acceptable,Good,Acceptable,Good,Good
+100499,Ordinary,Good,Acceptable,Good,Acceptable,Good,Good,Excellent,Acceptable,,Needs Improvement,Good,Needs Improvement,Needs Improvement
+100500,Ordinary,Acceptable,,Acceptable,Acceptable,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Acceptable
+100501,Green Car,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Poor,Acceptable
+100502,Ordinary,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,,Needs Improvement,Needs Improvement,
+100503,Green Car,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable
+100504,Green Car,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Needs Improvement,Acceptable,Excellent,Acceptable,Excellent,Needs Improvement,Acceptable,Excellent,Acceptable
+100505,Ordinary,Needs Improvement,Good,Good,Acceptable,Acceptable,Extremely Poor,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable
+100506,Green Car,Poor,Poor,Acceptable,Good,Needs Improvement,Poor,Needs Improvement,Acceptable,Poor,Needs Improvement,Acceptable,Acceptable,Poor
+100507,Ordinary,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Poor,Acceptable,Extremely Poor
+100508,Ordinary,Good,Good,Acceptable,Good,Acceptable,Poor,Good,Good,Acceptable,Good,Excellent,Acceptable,Good
+100509,Ordinary,Acceptable,Good,Good,Good,Acceptable,Excellent,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100510,Green Car,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Poor,Good,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good
+100511,Green Car,Good,Excellent,Good,Good,Acceptable,Acceptable,Good,Acceptable,Acceptable,Acceptable,Excellent,Good,
+100512,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement
+100513,Ordinary,Acceptable,,Good,Acceptable,Good,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Good,Good
+100514,Green Car,Poor,Extremely Poor,Poor,,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Acceptable,Extremely Poor,Poor,Extremely Poor
+100515,Ordinary,Poor,Extremely Poor,Poor,Extremely Poor,Needs Improvement,Extremely Poor,Poor,Poor,Extremely Poor,Extremely Poor,Acceptable,Extremely Poor,Poor
+100516,Ordinary,Extremely Poor,Needs Improvement,Needs Improvement,Acceptable,Poor,Poor,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable,Poor
+100517,Green Car,Acceptable,Excellent,Excellent,Acceptable,Good,Acceptable,Good,Good,Good,Excellent,Good,Acceptable,Poor
+100518,Ordinary,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Excellent,Poor,Acceptable,Excellent,Poor,Good,Good,Needs Improvement
+100519,Ordinary,Good,Excellent,Acceptable,Needs Improvement,Excellent,Excellent,Good,Good,Acceptable,Good,Good,Excellent,Good
+100520,Green Car,Needs Improvement,Needs Improvement,Good,Excellent,Excellent,Good,Excellent,Good,Needs Improvement,Good,Needs Improvement,Needs Improvement,Excellent
+100521,Ordinary,Needs Improvement,Excellent,Acceptable,Excellent,Acceptable,Good,Acceptable,Acceptable,Excellent,Good,Good,Good,Good
+100522,Ordinary,Needs Improvement,Needs Improvement,Good,Needs Improvement,Extremely Poor,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor
+100523,Ordinary,Good,Poor,,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable
+100524,Ordinary,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Extremely Poor,Acceptable,,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Acceptable
+100525,Ordinary,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Extremely Poor,Poor,Poor,Poor
+100526,Green Car,Poor,Poor,Poor,Good,Good,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement,Poor
+100527,Ordinary,Acceptable,Excellent,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Good,,Needs Improvement,Acceptable,Acceptable,Good
+100528,Green Car,Excellent,Good,Extremely Poor,Needs Improvement,Excellent,Acceptable,Needs Improvement,Poor,Needs Improvement,Good,Acceptable,Acceptable,Acceptable
+100529,Ordinary,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Good,Needs Improvement,Good,Good,Acceptable
+100530,Ordinary,Acceptable,Acceptable,Good,Extremely Poor,Excellent,Good,Needs Improvement,Needs Improvement,Acceptable,Poor,Good,Poor,Needs Improvement
+100531,Green Car,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor,Poor,Extremely Poor,Extremely Poor,Needs Improvement,Extremely Poor,Acceptable,Extremely Poor
+100532,Green Car,Acceptable,Acceptable,Excellent,Excellent,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Acceptable,Poor,Needs Improvement
+100533,Green Car,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Acceptable
+100534,Ordinary,Poor,Acceptable,Needs Improvement,Good,Good,,Acceptable,Good,Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100535,Green Car,Good,Poor,Acceptable,Acceptable,Poor,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100536,Ordinary,Good,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable,Good,Good,Acceptable,Needs Improvement,Needs Improvement,Excellent
+100537,Ordinary,Needs Improvement,Good,Good,Acceptable,Acceptable,Poor,Acceptable,,Acceptable,Acceptable,Poor,Acceptable,
+100538,Ordinary,Needs Improvement,Needs Improvement,Poor,Poor,Poor,Needs Improvement,Extremely Poor,Extremely Poor,Needs Improvement,Needs Improvement,Extremely Poor,,Poor
+100539,Ordinary,Good,Good,Acceptable,Good,Acceptable,,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Good
+100540,Ordinary,,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Extremely Poor,Poor,Poor,Needs Improvement,Poor,Needs Improvement
+100541,Green Car,Acceptable,Needs Improvement,Good,Good,Acceptable,Acceptable,Needs Improvement,Needs Improvement,,,Acceptable,Needs Improvement,Acceptable
+100542,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable
+100543,Ordinary,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Good,Good,Good,Poor,Poor,Needs Improvement,Good,Needs Improvement,Acceptable
+100544,Green Car,Acceptable,Good,Needs Improvement,Good,Good,Good,Good,Acceptable,Excellent,Excellent,Acceptable,Good,Good
+100545,Green Car,Excellent,Acceptable,Good,Acceptable,Excellent,Needs Improvement,Good,Good,Good,Excellent,Excellent,Excellent,Excellent
+100546,Ordinary,Acceptable,Acceptable,Good,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Poor,Needs Improvement
+100547,Ordinary,Good,Poor,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Poor,Good
+100548,Green Car,Extremely Poor,Extremely Poor,Needs Improvement,Poor,Poor,Poor,Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable
+100549,Ordinary,Good,Acceptable,Acceptable,Acceptable,Poor,Good,Poor,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good
+100550,Ordinary,Good,Good,Good,Needs Improvement,Good,Good,Good,Acceptable,Excellent,Excellent,Needs Improvement,Good,Acceptable
+100551,Ordinary,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Good,Acceptable,Good,Acceptable,Acceptable,Good,Acceptable,Acceptable
+100552,Ordinary,Acceptable,Good,Needs Improvement,Acceptable,Excellent,Acceptable,Good,Good,Acceptable,Acceptable,Acceptable,Acceptable,Extremely Poor
+100553,Ordinary,Excellent,Good,Excellent,Excellent,Good,Excellent,Good,Good,Acceptable,Good,Excellent,Excellent,Acceptable
+100554,Green Car,Poor,Acceptable,Poor,Poor,Excellent,Acceptable,Needs Improvement,Acceptable,,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100555,Green Car,Needs Improvement,Acceptable,Excellent,Acceptable,Acceptable,Good,Good,Needs Improvement,Acceptable,Good,Excellent,Needs Improvement,Excellent
+100556,Ordinary,Needs Improvement,Good,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable
+100557,Green Car,Excellent,Needs Improvement,Excellent,Acceptable,Excellent,Good,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Good
+100558,Green Car,Extremely Poor,Needs Improvement,Extremely Poor,Poor,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Extremely Poor,Extremely Poor,Poor,Extremely Poor,
+100559,Green Car,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Acceptable,Poor,Poor,Acceptable,Acceptable,Needs Improvement,Poor,Needs Improvement
+100560,Green Car,Good,Acceptable,Excellent,Good,Needs Improvement,Acceptable,Excellent,Good,Excellent,Good,Acceptable,Excellent,Good
+100561,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Good,Needs Improvement,Poor,Needs Improvement,Good,Acceptable,Poor
+100562,Ordinary,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Extremely Poor,Needs Improvement,Good,,Acceptable,Acceptable,Needs Improvement
+100563,Ordinary,Acceptable,Poor,Poor,Poor,Needs Improvement,Poor,Needs Improvement,Poor,Extremely Poor,,Poor,Acceptable,Poor
+100564,Ordinary,Acceptable,Excellent,Excellent,Good,,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Excellent,Good
+100565,Green Car,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Poor
+100566,Green Car,,Acceptable,Needs Improvement,Poor,Poor,Poor,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor,Extremely Poor
+100567,Green Car,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Excellent,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Good
+100568,Ordinary,Needs Improvement,Acceptable,Acceptable,Acceptable,Good,Acceptable,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Good,Needs Improvement
+100569,Ordinary,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Poor,Needs Improvement
+100570,Green Car,Good,Good,Good,Needs Improvement,Acceptable,Good,Excellent,Acceptable,Excellent,Acceptable,Good,Excellent,Excellent
+100571,Green Car,Needs Improvement,Poor,Acceptable,Acceptable,Poor,Poor,Needs Improvement,Acceptable,Good,Poor,Needs Improvement,Extremely Poor,Needs Improvement
+100572,Green Car,Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Poor,Needs Improvement,Extremely Poor,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor
+100573,Green Car,Good,Excellent,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Excellent,Excellent,Acceptable,Needs Improvement,Good,Needs Improvement,Excellent
+100574,Green Car,Needs Improvement,,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Good,Needs Improvement,Needs Improvement,Good,Excellent,Excellent,Needs Improvement
+100575,Green Car,Acceptable,Excellent,Good,Excellent,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Excellent,Excellent
+100576,Green Car,Good,Good,Acceptable,Excellent,Good,Excellent,Acceptable,Good,Needs Improvement,Good,Good,Acceptable,Acceptable
+100577,Ordinary,Acceptable,Good,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Good,Good
+100578,Green Car,Needs Improvement,Acceptable,Acceptable,Acceptable,Excellent,Good,Good,Excellent,Needs Improvement,Good,Excellent,Good,Excellent
+100579,Green Car,Acceptable,Poor,Acceptable,Extremely Poor,Poor,Needs Improvement,Poor,Poor,Needs Improvement,Acceptable,Poor,Needs Improvement,Poor
+100580,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Extremely Poor,Acceptable,Poor,Acceptable,Acceptable
+100581,Green Car,Acceptable,Good,Acceptable,Good,Good,Good,Acceptable,Excellent,Acceptable,Excellent,Poor,Good,Acceptable
+100582,Green Car,Good,Good,Acceptable,Acceptable,Good,Needs Improvement,Good,,Acceptable,Good,Acceptable,Acceptable,Acceptable
+100583,Ordinary,Needs Improvement,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor,Poor,Needs Improvement,Poor,Good,Poor
+100584,Green Car,Good,Excellent,Good,Excellent,Good,Acceptable,Needs Improvement,Needs Improvement,Good,Good,Poor,Good,Acceptable
+100585,Ordinary,Good,Needs Improvement,Acceptable,Needs Improvement,Good,Poor,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Good
+100586,Green Car,Needs Improvement,Good,Excellent,Excellent,Good,,Poor,Acceptable,Acceptable,Acceptable,Poor,Excellent,
+100587,Green Car,,Acceptable,Good,Good,Acceptable,Good,Excellent,Good,Needs Improvement,Needs Improvement,Good,Good,Good
+100588,Green Car,Acceptable,Good,Needs Improvement,Acceptable,Good,Needs Improvement,Needs Improvement,Poor,Good,Extremely Poor,Poor,Needs Improvement,Good
+100589,Green Car,Good,Good,Good,Excellent,Good,Acceptable,Good,Good,Excellent,Good,Good,Good,Excellent
+100590,Ordinary,Needs Improvement,Needs Improvement,Poor,Good,Poor,Acceptable,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Needs Improvement,Poor
+100591,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable
+100592,Ordinary,Poor,Poor,Acceptable,Acceptable,Needs Improvement,,Poor,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Poor,Needs Improvement
+100593,Green Car,Acceptable,Good,Good,Good,Acceptable,Good,Excellent,Acceptable,Acceptable,Excellent,Good,Acceptable,Needs Improvement
+100594,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Excellent,Needs Improvement,Acceptable,Needs Improvement,Excellent,Good,Needs Improvement,Needs Improvement
+100595,Green Car,Acceptable,Acceptable,Good,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Needs Improvement
+100596,Green Car,Poor,Extremely Poor,Needs Improvement,Extremely Poor,Acceptable,Acceptable,Extremely Poor,Acceptable,Needs Improvement,Acceptable,Poor,Extremely Poor,Needs Improvement
+100597,Green Car,Needs Improvement,Acceptable,Needs Improvement,Good,Acceptable,Good,Needs Improvement,Good,Good,Good,Acceptable,Good,Acceptable
+100598,Green Car,Needs Improvement,Needs Improvement,Good,Needs Improvement,Poor,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable
+100599,Ordinary,Acceptable,Excellent,Good,Good,Excellent,Excellent,Excellent,Good,Good,Excellent,Good,Acceptable,Good
+100600,Green Car,Good,Acceptable,Needs Improvement,Needs Improvement,Poor,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Poor,Needs Improvement,Acceptable
+100601,Green Car,Needs Improvement,Good,Needs Improvement,Needs Improvement,Acceptable,Poor,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement
+100602,Green Car,Needs Improvement,Good,,Poor,Good,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Good,Good,Acceptable
+100603,Ordinary,Good,Good,Excellent,Excellent,Excellent,Acceptable,Excellent,Acceptable,Good,Acceptable,Good,Excellent,Excellent
+100604,Ordinary,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,
+100605,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor
+100606,Ordinary,Poor,Poor,Needs Improvement,Needs Improvement,Poor,Poor,Extremely Poor,Needs Improvement,Poor,Good,Poor,Poor,Extremely Poor
+100607,Ordinary,Good,Needs Improvement,Acceptable,Acceptable,Excellent,Good,Acceptable,Acceptable,Excellent,Excellent,Good,Acceptable,Poor
+100608,Ordinary,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable
+100609,Ordinary,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Poor,Acceptable,Good,Good,Needs Improvement,Acceptable,Poor
+100610,Ordinary,Needs Improvement,Needs Improvement,Poor,Poor,Acceptable,Needs Improvement,Poor,Acceptable,Poor,Good,Acceptable,Needs Improvement,Needs Improvement
+100611,Green Car,Excellent,Acceptable,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable
+100612,Green Car,Acceptable,Good,Excellent,Excellent,Excellent,Excellent,Good,Good,Good,Acceptable,Acceptable,Acceptable,Good
+100613,Ordinary,Good,Poor,Poor,Poor,Acceptable,Poor,Acceptable,Needs Improvement,,Poor,Poor,Acceptable,Extremely Poor
+100614,Green Car,Needs Improvement,Poor,Poor,Acceptable,Extremely Poor,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Needs Improvement,Poor,Poor
+100615,Ordinary,Needs Improvement,Extremely Poor,Acceptable,Good,Good,Poor,Needs Improvement,Acceptable,Needs Improvement,Excellent,Acceptable,Good,Extremely Poor
+100616,Ordinary,Good,Good,Poor,Good,,Acceptable,Acceptable,Poor,Acceptable,Acceptable,Good,Needs Improvement,Acceptable
+100617,Ordinary,Acceptable,Good,Good,Good,,Acceptable,Excellent,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent
+100618,Green Car,Poor,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Good,Poor,Needs Improvement,Poor,Good,Needs Improvement
+100619,Green Car,Acceptable,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable
+100620,Ordinary,Acceptable,Good,Needs Improvement,Good,Acceptable,Acceptable,Excellent,Acceptable,Good,Needs Improvement,Acceptable,Good,Acceptable
+100621,Ordinary,Good,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Excellent,Acceptable,Acceptable,Poor,Acceptable
+100622,Green Car,Poor,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Needs Improvement,Poor,Poor,Extremely Poor,Poor,Acceptable,Extremely Poor,Extremely Poor
+100623,Ordinary,Excellent,Excellent,Acceptable,Good,Excellent,Good,Excellent,Good,Acceptable,Excellent,Excellent,Acceptable,Good
+100624,Ordinary,Extremely Poor,Needs Improvement,Poor,Poor,Extremely Poor,Poor,Poor,Needs Improvement,Poor,Extremely Poor,Poor,Poor,Acceptable
+100625,Ordinary,Needs Improvement,Acceptable,Extremely Poor,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100626,Green Car,Poor,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Poor,Needs Improvement,Needs Improvement,Poor
+100627,Green Car,Needs Improvement,Needs Improvement,Good,Good,Excellent,Needs Improvement,Needs Improvement,Good,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement
+100628,Ordinary,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement
+100629,Green Car,Poor,Good,Acceptable,Poor,Acceptable,Excellent,Acceptable,Acceptable,Acceptable,Good,Acceptable,Needs Improvement,Acceptable
+100630,Ordinary,Poor,Acceptable,Good,Excellent,Good,Needs Improvement,Good,Poor,Excellent,Excellent,Acceptable,Acceptable,Acceptable
+100631,Green Car,Acceptable,Acceptable,Poor,Acceptable,Acceptable,Good,Good,Excellent,Excellent,Acceptable,Excellent,Acceptable,
+100632,Green Car,Acceptable,Acceptable,Needs Improvement,Acceptable,Good,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Good
+100633,Ordinary,Acceptable,Poor,Excellent,Excellent,Acceptable,Excellent,Excellent,Acceptable,Acceptable,Acceptable,,Acceptable,Good
+100634,Ordinary,Acceptable,Acceptable,Good,Excellent,,Good,Good,Good,Good,Needs Improvement,Needs Improvement,Good,Good
+100635,Green Car,Good,Good,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement
+100636,Ordinary,Acceptable,Acceptable,Poor,Excellent,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Poor,Poor,Needs Improvement,Good
+100637,Green Car,Acceptable,Extremely Poor,Poor,Poor,Needs Improvement,Good,Extremely Poor,Acceptable,Poor,Poor,Poor,Needs Improvement,Acceptable
+100638,Ordinary,Poor,Needs Improvement,Good,Poor,Needs Improvement,,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,,Needs Improvement
+100639,Green Car,Good,Good,Good,Good,Good,Needs Improvement,Good,Good,Acceptable,Acceptable,Excellent,Acceptable,Good
+100640,Ordinary,Good,Needs Improvement,Needs Improvement,Good,Excellent,Needs Improvement,Acceptable,Good,Poor,Acceptable,Acceptable,Good,Extremely Poor
+100641,Green Car,Acceptable,Acceptable,Needs Improvement,Poor,Poor,Needs Improvement,Acceptable,Good,Acceptable,Good,Acceptable,Poor,Needs Improvement
+100642,Ordinary,Good,Needs Improvement,Excellent,Poor,Acceptable,Good,Good,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable
+100643,Green Car,,Good,,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Good
+100644,Ordinary,Needs Improvement,Excellent,Acceptable,Good,Acceptable,Excellent,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Excellent
+100645,Green Car,Acceptable,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Poor,Needs Improvement,Poor,Good,Acceptable
+100646,Ordinary,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Good,Good,Poor,Acceptable,Acceptable,Needs Improvement,Needs Improvement
+100647,Ordinary,Good,Acceptable,Acceptable,Good,Excellent,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Excellent,Acceptable,Good
+100648,Green Car,Acceptable,Acceptable,Good,Needs Improvement,Good,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable
+100649,Ordinary,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable,Needs Improvement,,Acceptable,Good,Poor,,Good,Poor
+100650,Ordinary,Needs Improvement,Acceptable,Poor,Acceptable,Good,Good,Good,Needs Improvement,Acceptable,Poor,Good,Poor,Acceptable
+100651,Ordinary,Poor,Good,Needs Improvement,Good,Excellent,Needs Improvement,Excellent,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Good
+100652,Ordinary,Acceptable,Acceptable,Acceptable,Acceptable,Good,Poor,Needs Improvement,,Needs Improvement,Good,Acceptable,Poor,Needs Improvement
+100653,Green Car,Needs Improvement,Poor,Poor,Poor,Needs Improvement,Acceptable,Poor,Extremely Poor,Acceptable,Needs Improvement,Extremely Poor,Acceptable,Needs Improvement
+100654,Green Car,Good,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Excellent,Excellent,Good,Good,Acceptable,Acceptable,Good
+100655,Green Car,Good,Acceptable,Excellent,Acceptable,Excellent,Needs Improvement,Good,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Good
+100656,Green Car,Acceptable,Good,Good,Acceptable,Good,Acceptable,Excellent,Good,Good,Excellent,Good,,Good
+100657,Ordinary,Needs Improvement,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Extremely Poor,,Poor,Needs Improvement,Acceptable,Poor
+100658,Green Car,Acceptable,Needs Improvement,Acceptable,Good,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Needs Improvement,Poor
+100659,Ordinary,Needs Improvement,Poor,Needs Improvement,Extremely Poor,Extremely Poor,Poor,Poor,Needs Improvement,Poor,Poor,Poor,Poor,Poor
+100660,Ordinary,Needs Improvement,Acceptable,Good,Good,Excellent,Needs Improvement,Acceptable,Good,Acceptable,Needs Improvement,Excellent,Good,Good
+100661,Ordinary,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Poor
+100662,Ordinary,Needs Improvement,Acceptable,Needs Improvement,,Poor,Acceptable,Acceptable,Poor,Acceptable,Extremely Poor,Poor,Acceptable,Acceptable
+100663,Green Car,Acceptable,Acceptable,Poor,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,Good
+100664,Ordinary,Needs Improvement,Needs Improvement,Poor,Good,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Good,Poor,Good,Poor,Good
+100665,Ordinary,Good,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Acceptable,Acceptable,Poor,Acceptable,Good,Needs Improvement,Acceptable
+100666,Ordinary,Good,Good,Good,Good,Good,Good,Acceptable,,Acceptable,Acceptable,Good,Excellent,Good
+100667,Ordinary,Acceptable,Good,Poor,Good,Good,Acceptable,Good,Good,Good,Acceptable,Excellent,Acceptable,Good
+100668,Ordinary,Needs Improvement,Acceptable,Needs Improvement,Excellent,Excellent,Poor,Acceptable,Poor,Acceptable,Acceptable,Acceptable,Good,Good
+100669,Green Car,Excellent,Good,Good,Excellent,Excellent,Good,Excellent,Excellent,Excellent,Excellent,Excellent,Good,Excellent
+100670,Ordinary,Good,Good,Needs Improvement,Good,Good,Excellent,Excellent,Excellent,Good,Good,Acceptable,Acceptable,Excellent
+100671,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Poor,Needs Improvement,Extremely Poor,Acceptable
+100672,Ordinary,Needs Improvement,Poor,Needs Improvement,Acceptable,Poor,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Poor,Extremely Poor,Needs Improvement
+100673,Green Car,Acceptable,Good,Acceptable,Acceptable,Excellent,Excellent,Acceptable,Excellent,Good,Good,Acceptable,Good,Acceptable
+100674,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Excellent,Good,,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Excellent
+100675,Ordinary,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Acceptable,Acceptable,,Good,Good
+100676,Ordinary,Good,Needs Improvement,Needs Improvement,Good,Needs Improvement,Good,Poor,Good,Needs Improvement,Good,Needs Improvement,,Acceptable
+100677,Green Car,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Acceptable
+100678,Ordinary,Poor,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement
+100679,Green Car,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Extremely Poor
+100680,Green Car,Poor,Acceptable,Good,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement,Good,
+100681,Green Car,Needs Improvement,Poor,Good,Good,Needs Improvement,Acceptable,Acceptable,Poor,Excellent,Needs Improvement,Good,Needs Improvement,Good
+100682,Green Car,Excellent,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Poor,Acceptable,Poor,Poor
+100683,Ordinary,Good,Acceptable,Good,Needs Improvement,Good,Acceptable,Acceptable,Excellent,Excellent,,Acceptable,Needs Improvement,Needs Improvement
+100684,Ordinary,Needs Improvement,Good,Good,Acceptable,Excellent,Acceptable,Acceptable,,Needs Improvement,Good,Acceptable,Acceptable,Good
+100685,Ordinary,Needs Improvement,Acceptable,Extremely Poor,Acceptable,Poor,Acceptable,Good,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable
+100686,Green Car,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Acceptable,Acceptable,Good,Acceptable
+100687,Ordinary,Good,Acceptable,Needs Improvement,Poor,Poor,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Needs Improvement,Acceptable,Acceptable
+100688,Green Car,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Poor,Acceptable,Poor,Extremely Poor,Needs Improvement,Acceptable,Acceptable,Acceptable
+100689,Ordinary,Needs Improvement,Acceptable,Good,,Good,Needs Improvement,Good,Good,Acceptable,Excellent,Good,Needs Improvement,Acceptable
+100690,Ordinary,Good,Needs Improvement,Good,Poor,Good,Needs Improvement,Acceptable,Needs Improvement,Excellent,Excellent,Acceptable,Poor,Needs Improvement
+100691,Ordinary,Good,Poor,Poor,Acceptable,Poor,Poor,Excellent,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Acceptable
+100692,Ordinary,Needs Improvement,Poor,Good,Good,Acceptable,Acceptable,Extremely Poor,Needs Improvement,Needs Improvement,Needs Improvement,Good,Good,Acceptable
+100693,Ordinary,Poor,Poor,Poor,Extremely Poor,Acceptable,Poor,Acceptable,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor
+100694,Green Car,Needs Improvement,Good,Good,Excellent,Good,Acceptable,Acceptable,Needs Improvement,Good,Acceptable,Acceptable,Good,Good
+100695,Ordinary,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Poor,Good,Acceptable,Needs Improvement,Poor,Poor,Needs Improvement,Poor,Acceptable
+100696,Ordinary,Good,Acceptable,Good,Good,Acceptable,Acceptable,Acceptable,Excellent,Good,Excellent,Good,Acceptable,Good
+100697,Green Car,Poor,Acceptable,Poor,Poor,Poor,Poor,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Needs Improvement,Poor,Needs Improvement
+100698,Green Car,Good,Needs Improvement,Needs Improvement,Good,Acceptable,Acceptable,Good,Poor,Acceptable,Poor,Acceptable,Needs Improvement,Poor
+100699,Ordinary,Needs Improvement,Good,Needs Improvement,Acceptable,Good,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Needs Improvement
+100700,Green Car,Acceptable,Acceptable,Acceptable,Excellent,Needs Improvement,Good,Needs Improvement,Excellent,Needs Improvement,Poor,Acceptable,Needs Improvement,Acceptable
+100701,Green Car,Acceptable,Good,Good,Acceptable,Poor,,Acceptable,Good,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement
+100702,Ordinary,Excellent,Acceptable,Good,Good,Excellent,Acceptable,Excellent,Acceptable,Excellent,Acceptable,Acceptable,Good,Excellent
+100703,Ordinary,Good,Good,Good,Good,Good,Good,Good,Excellent,Excellent,Acceptable,Good,Acceptable,Acceptable
+100704,Ordinary,Poor,Needs Improvement,Acceptable,Needs Improvement,Poor,Needs Improvement,Poor,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Poor
+100705,Ordinary,Good,Excellent,Good,Good,Acceptable,Good,Good,Acceptable,Acceptable,Good,Good,Good,Good
+100706,Green Car,Excellent,Good,Good,Good,Needs Improvement,Good,Good,Good,Acceptable,Needs Improvement,Excellent,Needs Improvement,Good
+100707,Green Car,Needs Improvement,Poor,Good,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Needs Improvement
+100708,Ordinary,Acceptable,Extremely Poor,Good,Acceptable,Good,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Needs Improvement,Good
+100709,Green Car,Good,Acceptable,Good,Acceptable,Needs Improvement,Good,Good,Good,Acceptable,Acceptable,Acceptable,Needs Improvement,Acceptable
+100710,Green Car,Acceptable,Poor,Acceptable,Good,Needs Improvement,Good,Needs Improvement,Acceptable,Poor,Good,Acceptable,Excellent,Needs Improvement
+100711,Ordinary,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Good,Needs Improvement,Acceptable,Acceptable,Poor,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement
+100712,Ordinary,Needs Improvement,Good,Excellent,Good,Acceptable,Good,Excellent,Acceptable,Excellent,Excellent,Excellent,Good,Good
+100713,Ordinary,Acceptable,Needs Improvement,Needs Improvement,Good,Acceptable,Good,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Acceptable,Poor
+100714,Green Car,Poor,Poor,Acceptable,Extremely Poor,Good,Needs Improvement,Poor,Poor,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Acceptable
+100715,Ordinary,Good,Acceptable,Acceptable,Good,Good,Acceptable,Poor,Acceptable,Good,Needs Improvement,Good,Excellent,Needs Improvement
+100716,Ordinary,Needs Improvement,Acceptable,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Poor,Poor,Acceptable,Needs Improvement,Poor
+100717,Green Car,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Acceptable,Needs Improvement,Good,Excellent
+100718,Green Car,Acceptable,Needs Improvement,,Excellent,Acceptable,Good,Good,Good,Good,Good,Poor,Good,Needs Improvement
+100719,Ordinary,Extremely Poor,Acceptable,Needs Improvement,Extremely Poor,Needs Improvement,Acceptable,Extremely Poor,Needs Improvement,Needs Improvement,Extremely Poor,Extremely Poor,Good,Needs Improvement
+100720,Ordinary,Good,Good,Needs Improvement,Poor,Excellent,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable
+100721,Green Car,Poor,Extremely Poor,Poor,Needs Improvement,Good,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Extremely Poor,Good,Acceptable,
+100722,Ordinary,Acceptable,Acceptable,Good,Needs Improvement,Extremely Poor,Acceptable,Good,Acceptable,Needs Improvement,Excellent,Acceptable,Acceptable,Poor
+100723,Ordinary,Acceptable,Excellent,Good,,Needs Improvement,Good,Needs Improvement,Good,Excellent,Good,Acceptable,Excellent,Acceptable
+100724,Green Car,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Extremely Poor,Needs Improvement,Extremely Poor,Acceptable,,Needs Improvement
+100725,Green Car,Needs Improvement,Needs Improvement,Extremely Poor,Acceptable,Poor,Needs Improvement,Acceptable,Poor,Acceptable,Needs Improvement,Good,Needs Improvement,Acceptable
+100726,Green Car,Acceptable,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement
+100727,Green Car,Extremely Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement,Extremely Poor,Needs Improvement,Needs Improvement,Poor,,Extremely Poor,Needs Improvement,Poor
+100728,Ordinary,Poor,Good,Poor,Acceptable,Poor,Poor,Good,Acceptable,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement
+100729,Green Car,Acceptable,Needs Improvement,Acceptable,Poor,Acceptable,Good,Acceptable,Acceptable,Excellent,Good,Good,Excellent,Needs Improvement
+100730,Green Car,Needs Improvement,Acceptable,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Poor,Good,Poor,Poor,Needs Improvement,Needs Improvement,Needs Improvement
+100731,Green Car,Good,Good,Poor,Needs Improvement,,Poor,Good,Acceptable,Needs Improvement,Poor,Acceptable,Needs Improvement,Needs Improvement
+100732,Green Car,Acceptable,Excellent,Good,Acceptable,Good,Good,Excellent,Good,Acceptable,Acceptable,Needs Improvement,Good,Needs Improvement
+100733,Ordinary,Good,Acceptable,Good,Acceptable,Good,Acceptable,Acceptable,Acceptable,Good,Needs Improvement,Needs Improvement,Needs Improvement,Poor
+100734,Ordinary,Good,Extremely Poor,Acceptable,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Needs Improvement
+100735,Ordinary,Excellent,Good,Acceptable,,Excellent,Good,Good,Needs Improvement,Needs Improvement,Acceptable,Good,Good,Good
+100736,Ordinary,Good,Extremely Poor,Acceptable,Acceptable,Acceptable,Acceptable,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Acceptable,Acceptable
+100737,Green Car,Needs Improvement,Acceptable,Poor,Acceptable,Good,Acceptable,Needs Improvement,Good,Acceptable,Poor,Good,Acceptable,Acceptable
+100738,Green Car,Acceptable,Excellent,Good,Poor,Needs Improvement,Good,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Needs Improvement,Poor,Acceptable
+100739,Green Car,Good,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Acceptable,Acceptable,Good,Good,Good,Good,,Acceptable
+100740,Green Car,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Extremely Poor,Poor,Extremely Poor,,Extremely Poor,Needs Improvement,Poor,Extremely Poor,Good
+100741,Ordinary,Acceptable,Good,Needs Improvement,Acceptable,Good,Good,Acceptable,Good,Good,Good,Needs Improvement,Good,Needs Improvement
+100742,Green Car,Needs Improvement,Excellent,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Needs Improvement,Acceptable,Acceptable,Excellent
+100743,Ordinary,Poor,Acceptable,Poor,Needs Improvement,Needs Improvement,Extremely Poor,Poor,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Needs Improvement
+100744,Green Car,Excellent,Needs Improvement,Good,Acceptable,Needs Improvement,Needs Improvement,Needs Improvement,Poor,Needs Improvement,Needs Improvement,Needs Improvement,Acceptable,Needs Improvement
+100745,Ordinary,Excellent,Excellent,Acceptable,Needs Improvement,Good,Good,Excellent,Good,Good,Excellent,Good,Acceptable,Acceptable
+100746,Green Car,Needs Improvement,Needs Improvement,Extremely Poor,Good,Acceptable,Good,Good,Acceptable,Good,Acceptable,,Acceptable,Good
+100747,Green Car,Acceptable,Needs Improvement,Acceptable,Acceptable,Needs Improvement,Needs Improvement,Excellent,Good,Good,Acceptable,Acceptable,Acceptable,Needs Improvement
+100748,Ordinary,Acceptable,Needs Improvement,Good,Needs Improvement,Excellent,Excellent,Acceptable,Excellent,Acceptable,Good,Excellent,Needs Improvement,Good
+100749,Green Car,Good,Excellent,Good,Acceptable,Good,Acceptable,Needs Improvement,Acceptable,Good,Good,Acceptable,Excellent,Excellent
+100750,Ordinary,Extremely Poor,Good,,Extremely Poor,Good,Good,Excellent,Acceptable,Acceptable,Acceptable,Acceptable,Excellent,Good
