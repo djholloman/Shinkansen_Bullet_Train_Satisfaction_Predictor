@@ -25,16 +25,16 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space
 <p>Train a model on passenger travel and survey data, then predict overall experience for the test set. Your files stay in this browser.</p></div></header>
 <main>
 <h2>Data</h2>
-<p>The hackathon data is preloaded: 94,379 training and 35,602 test passengers. Press <b>Train and predict</b> to use it (the default settings can take several minutes), or choose all four of your own CSV files.</p>
+<p>The hackathon data is preloaded: 94,379 training and 35,602 test passengers. Press <b>Train and predict</b> to use it (the default settings can take a minute or more), or choose all four of your own CSV files.</p>
 <label>Travel data, train <input type="file" id="travelTrain" accept=".csv"></label>
 <label>Survey data, train <input type="file" id="surveyTrain" accept=".csv"></label>
 <label>Travel data, test <input type="file" id="travelTest" accept=".csv"></label>
 <label>Survey data, test <input type="file" id="surveyTest" accept=".csv"></label>
 <h2>Model settings</h2>
-<label>Maximum trees <input type="number" id="trees" value="400" min="10" max="3000"></label>
+<label>Maximum trees <input type="number" id="trees" value="150" min="10" max="3000"></label>
 <label>Learning rate <input type="number" id="rate" value="0.1" min="0.005" max="0.5" step="0.005"></label>
 <label>Tree depth <input type="number" id="depth" value="8" min="2" max="10"></label>
-<label>Cross-validation folds <input type="number" id="folds" value="5" min="2" max="10"></label>
+<label>Cross-validation folds <input type="number" id="folds" value="2" min="2" max="10"></label>
 <button id="run">Train and predict</button><button id="stop" disabled>Stop</button><button id="save" disabled>Download submission.csv</button>
 <h2>Progress</h2>
 <progress id="bar" value="0" max="1"></progress>
