@@ -16,7 +16,21 @@ label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:
 input[type=number]{width:90px}input,button{font:inherit;color:inherit}
 button{background:var(--card);border:2px solid var(--blue);border-radius:999px;padding:8px 20px;cursor:pointer;margin:16px 8px 0 0}
 button:disabled{opacity:.4;cursor:default}
-progress{width:100%;accent-color:var(--blue)}
+#bar{height:22px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:2px}
+#fill{position:relative;width:0;min-width:0;height:100%;border-radius:10px;background:repeating-linear-gradient(115deg,#1148a8 0 12px,#3b7be0 12px 24px);background-size:53px 100%;transition:width .5s}
+#fill i{display:none;position:absolute;right:-6px;top:-3px;width:40px;height:24px;background:#f4f6f8;border:2px solid #1148a8;box-sizing:border-box;border-radius:6px 100% 40% 6px}
+#fill i::after{content:"";position:absolute;left:6px;top:4px;width:18px;height:6px;background:#14213d;border-radius:2px 6px 2px 2px}
+.running #fill{animation:flow .6s linear infinite;box-shadow:0 0 12px #3b7be0}
+.running #fill i,.done #fill i{display:block}
+@keyframes flow{to{background-position:53px 0}}
+#pct{margin:6px 0;text-align:right;font-variant-numeric:tabular-nums}
+.chart{display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+.chart svg{width:220px;fill:none;stroke-width:18}
+#yes{transition:stroke-dasharray 1.2s ease-out}
+.chart text{fill:var(--ink);stroke:none;text-anchor:middle;font:700 20px system-ui}.chart text.small{font:9px system-ui}
+.chart ul{list-style:none;padding:0}.chart li span{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+:root{--no:#e8833a}
+@media(prefers-reduced-motion:reduce){.running #fill{animation:none}#fill,#yes{transition:none}}
 pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space:pre-wrap;max-height:340px;overflow:auto}
 .track{position:relative;height:66px;overflow:hidden;background:linear-gradient(var(--line),var(--line)) 0 58px/100% 3px no-repeat,repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 20px) 0 61px/100% 5px no-repeat}
 .train{position:absolute;top:11px;left:0;width:480px;height:48px;animation:ride 6s linear infinite}
@@ -42,7 +56,20 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space
 <label>Cross-validation folds <input type="number" id="folds" value="2" min="2" max="10"></label>
 <button id="run">Train and predict</button><button id="stop" disabled>Stop</button><button id="save" disabled>Download submission.csv</button>
 <h2>Progress</h2>
-<progress id="bar" value="0" max="1"></progress>
+<div id="bar" role="progressbar" aria-label="Training progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="fill"><i></i></div></div>
+<p id="pct">0%</p>
+<section id="results" hidden>
+<h2>Predicted experience, test passengers</h2>
+<div class="chart">
+<svg viewBox="0 0 120 120" role="img" id="ring">
+<circle cx="60" cy="60" r="48" stroke="var(--no)"/>
+<circle id="yes" cx="60" cy="60" r="48" stroke="var(--blue)" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 60 60)"/>
+<text id="mid" x="60" y="62"></text><text class="small" x="60" y="77">satisfied</text>
+</svg>
+<ul><li><span style="background:var(--blue)"></span><b>Satisfied</b> <output id="yesText"></output></li>
+<li><span style="background:var(--no)"></span><b>Dissatisfied</b> <output id="noText"></output></li></ul>
+</div>
+</section>
 <pre id="log" aria-live="polite">Default data ready.</pre>
 </main>
 <script src="app.js"></script>

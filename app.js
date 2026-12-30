@@ -3,7 +3,26 @@ const FILES = ['travelTrain', 'surveyTrain', 'travelTest', 'surveyTest'];
 let worker, csv;
 
 const log = text => { $('log').textContent += '\n' + text; $('log').scrollTop = 1e9; };
-const finish = () => { worker?.terminate(); $('run').disabled = false; $('stop').disabled = true; };
+const setBar = v => {
+  const p = Math.round(v * 100);
+  $('fill').style.width = p + '%';
+  $('pct').textContent = p + '%';
+  $('bar').setAttribute('aria-valuenow', p);
+};
+
+function showResults(text) {
+  const rows = text.trim().split('\n').slice(1);
+  const total = rows.length, yes = rows.filter(r => r.endsWith(',1')).length;
+  const pct = (100 * yes / total).toFixed(1), rest = (100 - pct).toFixed(1);
+  $('yesText').textContent = `${pct}% (${yes.toLocaleString()} passengers)`;
+  $('noText').textContent = `${rest}% (${(total - yes).toLocaleString()} passengers)`;
+  $('mid').textContent = pct + '%';
+  $('ring').setAttribute('aria-label', `${pct}% satisfied, ${rest}% dissatisfied`);
+  $('results').hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => $('yes').setAttribute('stroke-dasharray', `${pct} 100`)));
+}
+
+const finish = () => { $('bar').classList.remove('running'); worker?.terminate(); $('run').disabled = false; $('stop').disabled = true; };
 
 $('run').onclick = async () => {
   const files = FILES.map(id => $(id).files[0]);
@@ -16,7 +35,9 @@ $('run').onclick = async () => {
     settings[id] = Number(el.value);
   }
   $('run').disabled = true; $('stop').disabled = false; $('save').disabled = true;
-  $('log').textContent = 'Reading files…'; $('bar').value = 0;
+  $('log').textContent = 'Reading files…'; setBar(0);
+  $('bar').className = 'running';
+  $('results').hidden = true; $('yes').setAttribute('stroke-dasharray', '0 100');
   let texts;
   try {
     texts = await Promise.all(sample ? FILES.map(async name => {
@@ -25,14 +46,14 @@ $('run').onclick = async () => {
       return res.text();
     }) : files.map(f => f.text()));
   } catch (e) {
-    log('Stopped: ' + e.message); $('run').disabled = false; $('stop').disabled = true; return;
+    log('Stopped: ' + e.message); $('bar').className = ''; $('run').disabled = false; $('stop').disabled = true; return;
   }
   if ($('stop').disabled) return;
   worker = new Worker('worker.js');
   worker.onmessage = ({ data }) => {
     if (data.log) log(data.log);
-    if (data.progress !== undefined) $('bar').value = data.progress;
-    if (data.csv) { csv = data.csv; $('save').disabled = false; finish(); }
+    if (data.progress !== undefined) setBar(data.progress);
+    if (data.csv) { csv = data.csv; $('save').disabled = false; finish(); $('bar').classList.add('done'); showResults(csv); }
     if (data.error) { log('Stopped: ' + data.error); finish(); }
   };
   worker.onerror = e => { log('Stopped: ' + e.message); finish(); };
