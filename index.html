@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shinkansen satisfaction predictor</title>
+<style>
+:root{--bg:#f7f9fb;--ink:#14213d;--blue:#1148a8;--line:#c9d3df;--card:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1726;--ink:#e8eef7;--blue:#6fa0f5;--line:#2c3a52;--card:#17223a;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{border-bottom:10px solid var(--blue);box-shadow:0 4px 0 var(--bg),0 7px 0 var(--blue);padding:32px 20px 20px}
+main,header div{max-width:680px;margin:auto}
+main{padding:32px 20px}
+h1{margin:0;font-size:2rem;line-height:1.15}h2{font-size:1.15rem;margin-top:32px}
+label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+input[type=number]{width:90px}input,button{font:inherit;color:inherit}
+button{background:var(--card);border:2px solid var(--blue);border-radius:999px;padding:8px 20px;cursor:pointer;margin:16px 8px 0 0}
+button:disabled{opacity:.4;cursor:default}
+progress{width:100%;accent-color:var(--blue)}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space:pre-wrap;max-height:340px;overflow:auto}
+</style>
+</head>
+<body>
+<header><div><h1>Shinkansen satisfaction predictor</h1>
+<p>Train a model on passenger travel and survey data, then predict overall experience for the test set. Your files stay in this browser.</p></div></header>
+<main>
+<h2>Choose the four CSV files</h2>
+<label>Travel data, train <input type="file" id="travelTrain" accept=".csv"></label>
+<label>Survey data, train <input type="file" id="surveyTrain" accept=".csv"></label>
+<label>Travel data, test <input type="file" id="travelTest" accept=".csv"></label>
+<label>Survey data, test <input type="file" id="surveyTest" accept=".csv"></label>
+<h2>Model settings</h2>
+<label>Maximum trees <input type="number" id="trees" value="400" min="10" max="3000"></label>
+<label>Learning rate <input type="number" id="rate" value="0.1" min="0.005" max="0.5" step="0.005"></label>
+<label>Tree depth <input type="number" id="depth" value="8" min="2" max="10"></label>
+<label>Cross-validation folds <input type="number" id="folds" value="5" min="2" max="10"></label>
+<button id="run">Train and predict</button><button id="stop" disabled>Stop</button><button id="save" disabled>Download submission.csv</button>
+<h2>Progress</h2>
+<progress id="bar" value="0" max="1"></progress>
+<pre id="log" aria-live="polite">Waiting for files.</pre>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
