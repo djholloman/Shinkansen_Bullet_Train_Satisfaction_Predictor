@@ -1,7 +1,7 @@
 # Shinkansen satisfaction predictor
 A static web app version of `shinkansen.py`. Training runs in your browser; no data is uploaded.
 
-The files in `sample/` are the hackathon data (94,379 training and 35,602 test passengers), loaded by default.
+The files in `sample/` are the passenger data (94,379 training and 35,602 test passengers), loaded by default.
 
 ## Publish on GitHub Pages
 1. Unzip, then upload the files to the root of a repository.
@@ -14,4 +14,4 @@ To test locally: `python -m http.server`, then open http://localhost:8000.
 - The hyperparameter search and the LightGBM/XGBoost stacking are not included. Change settings in the page instead.
 - Engineered features are used in the final model.
 
-Do not commit the competition CSV files to a public repository unless its rules allow it.
+Do not commit the dataset CSV files to a public repository unless its rules allow it.

@@ -18,14 +18,19 @@ button{background:var(--card);border:2px solid var(--blue);border-radius:999px;p
 button:disabled{opacity:.4;cursor:default}
 progress{width:100%;accent-color:var(--blue)}
 pre{background:var(--card);border:1px solid var(--line);padding:12px;white-space:pre-wrap;max-height:340px;overflow:auto}
+.track{position:relative;height:66px;overflow:hidden;background:linear-gradient(var(--line),var(--line)) 0 58px/100% 3px no-repeat,repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 20px) 0 61px/100% 5px no-repeat}
+.train{position:absolute;top:11px;left:0;width:480px;height:48px;animation:ride 6s linear infinite}
+@keyframes ride{from{transform:translateX(-480px)}to{transform:translateX(100vw)}}
+@media(prefers-reduced-motion:reduce){.train{animation:none;left:calc(50% - 240px)}}
 </style>
 </head>
 <body>
+<div class="track" aria-hidden="true"><svg class="train" viewBox="0 0 480 48"><path fill="#f4f6f8" stroke="#8b98a9" d="M34 10H150V40H4Q8 14 34 10Z"/><rect fill="#f4f6f8" stroke="#8b98a9" x="154" y="10" width="140" height="30" rx="3"/><path fill="#f4f6f8" stroke="#8b98a9" d="M298 10H385C420 12 448 27 472 34Q478 40 464 40H298Z"/><path fill="#1148a8" d="M10 31H150V35H7ZM154 31H294V35H154ZM298 31H465L472 35H298Z"/><g fill="#14213d"><rect x="36" y="17" width="13" height="10" rx="3"/><rect x="56" y="17" width="13" height="10" rx="3"/><rect x="76" y="17" width="13" height="10" rx="3"/><rect x="96" y="17" width="13" height="10" rx="3"/><rect x="116" y="17" width="13" height="10" rx="3"/><rect x="136" y="17" width="13" height="10" rx="3"/><rect x="162" y="17" width="13" height="10" rx="3"/><rect x="182" y="17" width="13" height="10" rx="3"/><rect x="202" y="17" width="13" height="10" rx="3"/><rect x="222" y="17" width="13" height="10" rx="3"/><rect x="242" y="17" width="13" height="10" rx="3"/><rect x="262" y="17" width="13" height="10" rx="3"/><rect x="282" y="17" width="13" height="10" rx="3"/><rect x="304" y="17" width="13" height="10" rx="3"/><rect x="324" y="17" width="13" height="10" rx="3"/><rect x="344" y="17" width="13" height="10" rx="3"/><rect x="364" y="17" width="13" height="10" rx="3"/><path d="M392 15Q412 18 430 27H396Z"/></g><g fill="#4a5568"><circle cx="32" cy="42" r="5"/><circle cx="48" cy="42" r="5"/><circle cx="118" cy="42" r="5"/><circle cx="134" cy="42" r="5"/><circle cx="172" cy="42" r="5"/><circle cx="188" cy="42" r="5"/><circle cx="260" cy="42" r="5"/><circle cx="276" cy="42" r="5"/><circle cx="318" cy="42" r="5"/><circle cx="334" cy="42" r="5"/><circle cx="418" cy="42" r="5"/><circle cx="434" cy="42" r="5"/></g></svg></div>
 <header><div><h1>Shinkansen satisfaction predictor</h1>
 <p>Train a model on passenger travel and survey data, then predict overall experience for the test set. Your files stay in this browser.</p></div></header>
 <main>
 <h2>Data</h2>
-<p>The hackathon data is preloaded: 94,379 training and 35,602 test passengers. Press <b>Train and predict</b> to use it (the default settings can take a minute or more), or choose all four of your own CSV files.</p>
+<p>The passenger data is preloaded: 94,379 training and 35,602 test passengers. Press <b>Train and predict</b> to use it (the default settings can take a minute or more), or choose all four of your own CSV files.</p>
 <label>Travel data, train <input type="file" id="travelTrain" accept=".csv"></label>
 <label>Survey data, train <input type="file" id="surveyTrain" accept=".csv"></label>
 <label>Travel data, test <input type="file" id="travelTest" accept=".csv"></label>
